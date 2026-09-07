@@ -3190,6 +3190,7 @@
             "water": "Bebiste un poco de agua"
         },
         "error": {
+            "applicationcontrol": "Windows ha bloqueado la carga de un archivo del juego:\n<i>Data/Plugins/native.dll</i>\n\nEsto suele deberse al <b>Control de aplicaciones inteligente</b> o a una política de control de aplicaciones en tu PC, que bloquea archivos que aún no considera de confianza. El archivo en sí parece estar intacto.\n\nVerificá la configuración de \"Control de aplicaciones inteligente\" en Seguridad de Windows (Control de aplicaciones y navegador). Lamentablemente, el juego no puede ejecutarse mientras este archivo esté bloqueado.\n\nEste es el mensaje de error real:\n<color=yellow>{0}</color>",
             "blueprints": {
                 "cannotread": "¡No se pueden leer los datos del plano!",
                 "cannotreadfile": "¡No se pudo leer el archivo del plano!",
@@ -3207,6 +3208,7 @@
             "graphicsmemory": "Parece haber un error relacionado con {0} o con la memoria gráfica. Puede deberse a poca VRAM o a un problema del controlador gráfico. Si tu controlador está actualizado, intentá reducir las configuraciones gráficas (especialmente la calidad de texturas) para disminuir el uso de VRAM.\n\n<color=yellow>Error: {1}</color>",
             "graphicswarning": "Ocurrió un error interno de {0}. Generalmente pasa si el controlador gráfico está desactualizado o si la tarjeta no soporta cierta función.\nDescargá e instalá el último controlador desde la página del fabricante de tu tarjeta gráfica.\n\n<color=yellow>Error: {1}</color>",
             "header": {
+                "applicationcontrol": "Archivo del juego bloqueado por Windows",
                 "compatibilityissue": "Problema de compatibilidad",
                 "entrypointnotfound": "Punto de entrada no encontrado",
                 "filesystemaccessdenied": "No se puede leer/escribir archivo",
@@ -3704,6 +3706,8 @@
             "cannotdowhilepassengers": "No podés hacer eso mientras todavía hay pasajeros",
             "changegear": "Para acelerar, usá {0} y {1} para cambiar de marcha",
             "exit": "Presioná ESC para salir",
+            "findvehiclenotfound": "No se encontró ningún vehículo",
+            "findvehiclewhiledriving": "Ehm... ¿podría ser que estés sentado en el vehículo ahora mismo?",
             "missingcomponent": "A este vehículo todavía le falta {0} componente",
             "missingcomponents": "A este vehículo todavía le faltan {0} componentes",
             "nofreeseat": "No se encontró ningún asiento libre",
@@ -4913,6 +4917,7 @@
             "editnpc": "Determina si el jugador puede usar el comando \"editnpc\" para editar NPCs existentes (apariencia, ropa, comportamiento, etc.)",
             "findbase": "Determina si el jugador puede usar el comando \"findbase\" para localizar el chunk con más elementos de construcción",
             "findmount": "Determina si el jugador puede ejecutar el comando \"findmount\" para encontrar la última montura que utilizó",
+            "findvehicle": "Determina si el jugador puede ejecutar el comando \"findvehicle\" para encontrar su último vehículo utilizado o sus propios vehículos",
             "gc": "Determina si el jugador puede invocar el recolector de basura del servidor (comando \"servergc\")",
             "getplayerinfo": "Determina si el jugador puede consultar información de otros jugadores mediante el comando \"playerinfo\"",
             "getserverinfo": "Determina si el jugador puede consultar información del servidor mediante el comando \"serverinfo\"",
