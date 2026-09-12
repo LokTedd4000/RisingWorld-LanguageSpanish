@@ -3432,6 +3432,7 @@
             "craftingrecipemismatch": "La receta de fabricación en el servidor no coincide",
             "groupinvite": "{0} quiere invitarte a su grupo",
             "groupinvitedeclined": "{0} rechazó tu invitación al grupo",
+            "groupinvitefemale": "{0} quiere invitarte a su grupo",
             "groupjoined": "{0} se unió a tu grupo",
             "groupleft": "{0} dejó tu grupo",
             "illegalstate": "¡Se superó el límite de estado ilegal! Verificá tu conexión a internet y asegurate de no usar archivos del juego modificados.",
@@ -5907,6 +5908,7 @@
             "infodialogcontainer": {
                 "buttoncontainer": {
                     "quitbutton": "Salir",
+                    "sendbutton": "Enviar informe",
                     "visitforumbutton": "Visitar foro"
                 }
             }
@@ -7395,7 +7397,8 @@
             "serverinfo": {
                 "close": "Cerrar",
                 "connect": "Conectar"
-            }
+            },
+            "serveroffline": "Desconectado"
         },
         "npceditmessagebox": {
             "contentcontainer": {
@@ -7418,6 +7421,9 @@
                     },
                     "flagsheader": "Atributos"
                 },
+                "hungercontainer": {
+					"hungerheader": "Hambre"
+				},
                 "misccontainer": {
                     "healthcolumn": {
                         "healthheader": "Salud"
@@ -7478,6 +7484,9 @@
                         }
                     }
                 },
+                "tamingcontainer": {
+					"tamingheader": "Domesticado"
+				},
                 "topcontainer": {
                     "namecolumn": {
                         "nameheader": "Nombre personalizado (opcional)"
@@ -8053,6 +8062,7 @@
                     "waterupdateinterval": "Determina con qué frecuencia el juego debe recalcular el flujo de agua por <b>segundo</b>. <u>Valores más altos tienen mayor impacto en el rendimiento</u>",
                     "waterwakeeffect": "Determina si los botes y otros elementos en movimiento deben dejar una estela en el agua.\n\nPuede causar problemas de rendimiento en tarjetas gráficas antiguas.",
                     "waterwaves": "Determina si el juego debe calcular olas 3D reales en el agua",
+                    "weatherparticles": "Determina la cantidad de partículas de lluvia y nieve. Reduce este valor si el juego sufre tirones o se bloquea durante lluvias o nevadas intensas (por ejemplo, en portátiles o tarjetas gráficas antiguas)",
                     "wind": "Determina el modo de viento"
                 },
                 "underwatergodrays": "Rayos solares submarinos",
@@ -8126,6 +8136,7 @@
                 "waterupdateinterval": "Intervalo de actualización del agua",
                 "waterwakeeffect": "Efecto de estela en el agua",
                 "waterwaves": "Olas en el agua",
+                "weatherparticles": "Partículas meteorológicas",
                 "wind": "Calidad del viento",
                 "windowed": "Ventana"
             },
@@ -8228,6 +8239,7 @@
                 "hudshowselecteditem": "HUD: Mostrar ítem seleccionado",
                 "hungerthirst": "Hambre / Sed (solo supervivencia)",
                 "hungerthirstduration": "Duración de hambre / sed",
+                "iceslidingintensity": "Resbaladicidad del hielo",
                 "imagemaxresolution": "Resolución máxima",
                 "instantdigging": "Cavar al instante (solo supervivencia)",
                 "inventorybackgroundcolor": "HUD: Color del inventario",
