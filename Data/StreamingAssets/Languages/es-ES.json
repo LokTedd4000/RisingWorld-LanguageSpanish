@@ -10,6 +10,7 @@
                 "empty": "Vacío",
                 "fabric": "Tela",
                 "glass": "Vidrio",
+                "liquid": "Líquido",
                 "loam": "Arcilla",
                 "marble": "Mármol",
                 "metal": "Metal",
@@ -26,7 +27,8 @@
                 "woodplanks": "Tablones de madera"
             },
             "desc": {
-                "emissive": "Material auto-luminiscente. El color e intensidad de la luz se pueden ajustar"
+                "emissive": "Material auto-luminiscente. El color e intensidad de la luz se pueden ajustar",
+                "water": "El agua como elemento de construcción (solo en modo creativo)"
             },
             "names": {
                 "basalt": "Basalto",
@@ -52,6 +54,7 @@
                 "stainedglass": "Vidrio de colores",
                 "steelrope": "Cable de acero",
                 "thatchedroof": "Techo de paja",
+                "water": "Agua",
                 "woodshingles": "Tejas de madera"
             }
         },
@@ -834,6 +837,7 @@
             "refresh": "Actualizar estado"
         },
         "item": {
+            "changecolor": "Cambiar el color",
             "changeshape": "Cambiar forma",
             "drop": "Soltar ítem",
             "duplicate": "Duplicar",
@@ -1138,6 +1142,7 @@
             "build": "Construcción",
             "clothing": "Ropa",
             "craftingstations": "Mesas de trabajo",
+            "creative": "Creativo",
             "electricity": "Electricidad",
             "equipment": "Equipamiento",
             "food": "Comida",
@@ -1149,6 +1154,7 @@
             "vehicles": "Vehículos",
             "weapons": "Armas"
         },
+        "favorites": "Favoritos",
         "new": "Nuevo",
         "recipecountformat": "({0} / {1})",
         "selectcolor": "Seleccionar color para el elemento de construcción",
@@ -1211,6 +1217,7 @@
             "storages": "Almacenamientos",
             "survival": "Supervivencia",
             "tables": "Mesas",
+            "technical": "Objetos técnicos",
             "top": "Parte superior",
             "transmissions": "Transmisiones",
             "traps": "Trampas",
@@ -1351,8 +1358,12 @@
                 "buttonsouth": "X",
                 "buttonwest": "□",
                 "select": "Share",
-                "start": "Options"
+                "start": "Options",
+                 "touchpadbutton": "Touchpad"
             },
+            "ps5": {
+				"select": "Crear"
+			},
             "rightshoulder": "Botón superior derecho",
             "rightstick": "Stick derecho",
             "rightstickpress": "Stick derecho (presionar)",
@@ -1661,6 +1672,9 @@
             "desc": "Muestra la hora actual",
             "name": "Reloj de bolsillo"
         },
+         "clothingitem": {
+			"name": "Ropa"
+		},
         "coal": {
             "name": "Carbón"
         },
@@ -2214,6 +2228,10 @@
         },
         "plantitem": {
 			"name": "Planta"
+		},
+        "plantseed": {
+			"name": "Semilla",
+			"plantname": "Semilla: {0}"
 		},
         "polarbearpelt": {
             "name": "Piel de oso polar"
@@ -2932,6 +2950,16 @@
             "terrainnopivots": "¡No podés usar el ajuste modular si el plano contiene terreno!"
         },
         "building": {
+            "arc": {
+				"angle": "Ángulo del arco: {0}°",
+				"direction": "Dirección del arco: {0}",
+				"height": {
+					"follow": "Punto final del arco: Sigue la altura objetivo",
+					"keep": "Punto final del arco: Misma altura que el punto inicial"
+				},
+				"off": "Posición del arco: Deshabilitada",
+				"on": "Posición del arco: Habilitada (mantén pulsado {0} y apunta al punto final)"
+			},
             "flipped": "Elemento girado",
             "gap": "Espacio: {0}",
             "grid": {
@@ -2951,6 +2979,7 @@
                 "on": "Ajuste modular: Activado",
                 "simplebuilding": "No se puede usar el ajuste modular en modo de construcción simple.\n\nDesactivá la construcción simple (mantené {0}) para más control"
             },
+            "offset": "Desplazamiento  X {0}  Y {1}  Z {2}",
             "pivotcenter": {
                 "off": "Desactivar modo de edición de centro",
                 "on": "Activar modo de edición de centro"
@@ -2973,7 +3002,21 @@
             },
             "surfaceoffset": "Desplazamiento de superficie  X {0}  Y {1}  Z {2}",
             "surfacesize": "Tamaño de superficie  X {0}  Y {1}  Z {2}",
-            "tiling": "Escala de textura  {0}"
+            "terrain": {
+				"off": "Colocación adaptada al terreno: Desactivada",
+				"on": "Colocación adaptada al terreno: Activada (mantén presionado {0} y apunta al punto final)",
+				"smoothing": "Seguimiento del terreno: Suavizado de {0} m",
+				"tolerance": "Seguimiento del terreno: Profundidad máxima de hundimiento {0} × espesor del elemento",
+				"unsupported": "Seguimiento del terreno: El elemento no debe estar inclinado hacia un lado ni estar en posición vertical"
+			},
+            "tiling": "Escala de textura  {0}",
+            "trim": {
+				"done": "Lado recortado al elemento adyacente (nueva longitud {0})",
+				"doneall": "Elemento recortado a los elementos adyacentes (tamaño {0} x {1} x {2})",
+				"hold": "Mantén presionado {0} y presiona una tecla de dirección ({1}, {2}, {3}, {4}, {5}, {6}) para recortar un solo lado del elemento",
+				"nocontact": "Debes mirar primero hacia una superficie sólida antes de recortar",
+				"noneighbors": "No se encontraron elementos adyacentes a los que recortar"
+			}
         },
         "clothes": {
             "helmetlamp": "Puedes encender la luz del casco pulsando {0}",
@@ -3121,6 +3164,8 @@
             "requiresadvancedworkbench": "¡Necesitás una mesa de trabajo más avanzada para fabricar este objeto!"
         },
         "creative": {
+            "areacornerend": "Editar el punto final",
+			"areacornerstart": "Editar el punto inicial",
             "areacreate": "Herramienta de creación de áreas",
             "areacreated": "Área creada",
             "areadeleted": "Área eliminada",
@@ -3283,11 +3328,13 @@
             },
             "break": "¡Tu objeto acaba de romperse!",
             "breakwarning": "Este objeto no durará mucho más...",
+            "breakwarningfinal": "¡Este artículo está a punto de romperse en cualquier momento!",
             "breakwarningprimitiveaxe": "¡Deberías conseguir un hacha nueva <u>lo antes posible</u>!\nPorque este hacha no durará para siempre...",
             "bucket": {
                 "alreadyfull": "Este balde ya está lleno",
                 "empty": "Este balde está vacío",
-                "holdtopour": "Mantené presionado para vaciar el balde"
+                "holdtopour": "Mantené presionado para vaciar el balde",
+                "nosaltwater": "No puedes llenar el cubo con agua salada"
             },
             "cannotpickup": "No podés recoger este objeto",
             "cannotplace": "No podés colocar este objeto",
@@ -3367,7 +3414,9 @@
         "loading": {
             "somethingwentwrong": "Algo salió mal...",
             "unabletoconnect": "No se pudo conectar al servidor",
-            "unabletoconnectp2p": "No se pudo unir a la partida"
+            "unabletoconnectp2p": "No se pudo unir a la partida",
+            "unabletoinitnetwork": "No se puede inicializar la conexión de red.\n\nEn Linux, asegúrate de que IPv6 no esté desactivado a nivel del kernel (por ejemplo, mediante el parámetro de arranque \"ipv6.disable=1\"). Está bien desactivar IPv6 mediante sysctl.",
+			"unabletoresolve": "No se puede resolver la dirección del servidor \"{0}\".\n\nPor favor, revisa la dirección y tu conexión a Internet."
         },
         "mainmenu": {
             "mp": {
@@ -3492,8 +3541,17 @@
                 "confirmdeletenpcstitle": "Por favor confirmá...",
                 "deleteallnpcs": "¿Realmente querés eliminar TODOS los NPCs de tu mundo? ¡No podrás deshacer esto!",
                 "deleteallnpcstitle": "Eliminar <u>todos</u> los NPCs...",
+                "deletefilterednpcs": "¿De verdad quieres eliminar {0} NPC?\n\n{1}\n\n¡No podrás deshacer eso!",
                 "deletenpcs": "¿Realmente querés eliminar estos NPCs?\nNpc: {0}\nRango: {1}",
-                "deletenpcstitle": "Eliminar <u>todos</u> los NPCs..."
+                "deletenpcstitle": "Eliminar <u>todos</u> los NPCs...",
+                "filtercontact": "Contacto del jugador: {0}",
+				"filterexclude": "Excluidos: {0}",
+				"filteridle": "Último contacto del jugador hace más de {0} días",
+				"filterrange": "Rango: {0}",
+				"filterspawned": "Apareció hace más de {0} días",
+				"filtertaming": "Domesticación: {0}",
+				"filtertype": "Tipo: {0}",
+				"nomatch": "No hay NPC que coincidan con los filtros indicados"
             },
             "dontpickupnewborn": "No deberías recoger a un recién nacido todavía",
             "milkcooldown": "Este animal no está dando leche en este momento",
@@ -3609,6 +3667,7 @@
             },
             "spinningwheel": {
                 "progress": "Progreso: {0}",
+                "toofar": "Estás muy lejos de la rueca",
                 "usereel": "Para usar la rueda de hilar, interactuá con la bobina mientras tenés fibras o lana en la mano"
             },
             "storage": {
@@ -3649,8 +3708,15 @@
             "nopve": "El modo PVE no está permitido",
             "nopvp": "El modo PVP no está permitido",
             "noteleport": "La teletransportación no está permitida",
+            "nothirdperson": "La vista en tercera persona no está permitida en este servidor",
+			"nothirdpersonanymore": "La vista en tercera persona ya no está permitida",
+			"nothirdpersonsingleplayer": "La vista en tercera persona está desactivada",
             "novoip": "El chat de voz no está permitido"
         },
+        "pianosheet": {
+			"empty": "Este archivo no contiene notas",
+			"error": "No se pudo cargar la partitura"
+		},
         "placed": "Colocado: {0}",
         "placing": "Colocando: {0}",
         "processing": "Procesando...",
@@ -3729,12 +3795,17 @@
             "outofammo": "Sin munición"
         },
         "world": {
+            "corruptchunkblocked": "Los datos almacenados en esta área están dañados. Se han bloqueado los cambios en esta zona para evitar la pérdida de datos. Por favor, avisa a un administrador.",
+			"corruptchunkdata": "Datos dañados {1} en el bloque {0} (se ha guardado una copia de seguridad en la carpeta CorruptData del mundo). Los cambios en ese bloque están bloqueados; usa el comando 'repairchunk' para repararlo.",
+			"corruptchunkrepaired": "El bloque {0} ha sido reparado: {1}",
             "createbackup": "¿Querés crear una copia de seguridad de tu mundo?\n\nLas copias de seguridad se guardan en la carpeta \"Backups\" del directorio del juego.\n\nComo alternativa, también podés restaurarlas haciendo clic derecho sobre el mundo en el menú de un jugador",
             "createbackupfirst": "¿Te gustaría crear primero una copia de seguridad de tu mundo?\n\nDespués podés restaurarla en cualquier momento haciendo clic derecho sobre el mundo en tu menú de un jugador",
             "createbackupfirsttitle": "¿Crear primero una copia de seguridad?",
             "createbackuptitle": "Crear copia de seguridad del mundo",
             "deletechunk": "¿Realmente querés eliminar el sector {0} {1}? Esto reiniciará todos los cambios y eliminará todo lo que construiste en este sector.\n\nNota: Un sector tiene un tamaño de 32x32 bloques.\n\n<color=red>Presioná cancelar para anular esta operación</color>",
             "deletechunkheader": "ELIMINAR SECTOR:  {0}   {1}",
+            "deletechunkpart": "¿De verdad quieres eliminar la parte de bloque {0} {1} {2}? Esto restablecerá todos los cambios y eliminará todo lo que hayas construido en esta parte de bloque.\n\nNota: Una parte de bloque tiene un tamaño de 32x32 bloques y una altura de 64 bloques.\n\n<color=red>Presiona Cancelar para abortar esta operación</color>",
+			"deletechunkpartheader": "ELIMINAR PARTE DEl BLOQUE:  {0}   {1}   {2}",
             "deletesector": "¿Realmente querés eliminar el sector {0} {1}? Esto eliminará todos los sectores de este sector (lo que también significa que todo lo construido allí será eliminado).\n\n<b>Nota: Para verificar tu posición actual de sector, podés presionar F3 para ver tu sector actual en la parte superior.</b>\n\n<color=red>Presioná cancelar para anular esta operación</color>",
             "deletesectorconfirm": "Confirmá de nuevo que querés eliminar el sector. El sector contiene:\n<color=yellow>\n{0} sectores\n{1} elementos de construcción\n{2} objetos\n</color>\n<b>¡Después de eliminar el sector, no hay forma de restaurar los sectores!</b>",
             "deletesectorheader": "ELIMINAR SECTOR:  {0}   {1}",
@@ -3785,7 +3856,8 @@
         },
         "oredetector": {
             "allores": "<Todos los minerales>",
-            "display": "{0}\n<size=85%>{1}</size>\nSeñal: {2} %"
+            "display": "{0}\n<size=85%>{1}</size>\nSeñal: {2} %",
+            "hud": "<smallcaps>{0}\n<size=60%>Señal: {1} %</size></smallcaps>"
         },
         "storages": {
             "saddlebag": "Alforja"
@@ -3797,7 +3869,8 @@
         "world": {
             "caves": {
                 "disabled": "Sin cuevas",
-                "enabled": "Cuevas activadas"
+                "enabled": "Cuevas activadas",
+                "legacy": "Cuevas antiguas"
             },
             "corrupted": "Corrupto",
             "disablednpcs": "PNJs desactivados",
@@ -3923,6 +3996,9 @@
         "deerstag": {
             "name": "Venado"
         },
+        "dolphin": {
+			"name": "Delfín"
+		},
         "dummy": {
             "name": "Muñeco de práctica"
         },
@@ -4019,6 +4095,9 @@
         "scorpion": {
             "name": "Escorpión"
         },
+        "seahorse": {
+			"name": "Caballito de mar"
+		},
         "sheep": {
             "name": "Oveja"
         },
@@ -4043,6 +4122,9 @@
         "unicorn": {
             "name": "Unicornio"
         },
+        "whiteshark": {
+			"name": "Tiburón blanco"
+		},
         "wildboar": {
             "name": "Jabalí"
         },
@@ -4714,6 +4796,10 @@
             "desc": "Un bloque de color sólido, siempre iluminado de manera uniforme, sin sombreado ni sombras",
             "name": "Bloque técnico"
         },
+        "technicalsmoke": {
+			"desc": "Un efecto de partículas de humo configurable",
+			"name": "Humo técnico"
+		},
         "technicalwaterdrops": {
 			"desc": "Un efecto de partículas de gotas de agua configurable",
 	        "name": "Gotas de agua técnicas"
@@ -5014,6 +5100,7 @@
             "pve": "Determina si el PvE está permitido para este jugador (es decir, si puede atacar NPCs)",
             "pvp": "Determina si el PvP está permitido para este jugador (es decir, si puede atacar a otros jugadores)",
             "ridemounts": "Determina si el jugador puede montar animales",
+            "thirdperson": "Determina si al jugador se le permite activar la vista en tercera persona",
             "unlockalldoors": "Determina si el jugador puede desbloquear todas las puertas (incluso las que no posee)",
             "useallchests": "Determina si el jugador puede acceder a todos los cofres (incluso los que no posee)",
             "usealldoors": "Determina si el jugador puede abrir o cerrar todas las puertas (incluso las que no le pertenecen)",
@@ -5104,7 +5191,9 @@
         "biznaga": "Biznaga",
         "braincoral": "Coral cerebro",
         "branches": "Ramas",
+        "broadleaf_seedling": "Planta de follaje",
         "bush": "Arbusto",
+        "bush_seedling": "Plántula de arbusto",
         "bushcedar": "Arbusto",
         "cactus": "Cactus",
         "cactussmall": "Cactus (pequeño)",
@@ -5118,6 +5207,7 @@
             "misc": "Misceláneos",
             "other": "Otros",
             "plants": "Plantas",
+            "plantsaplings": "Plántulas",
             "rocks": "Rocas",
             "saplings": "Brotes",
             "trees": "Árboles",
@@ -5139,15 +5229,19 @@
         "deadbush": "Arbusto seco",
         "drygrass": "Pasto seco",
         "duckweed": "Lenteja de agua",
+        "duckweed_seedling": "Plántula de Lenteja de agua",
         "eusmilia": "Eusmilia fastigiata",
         "felledtree": "Árbol talado",
         "fern": "Helecho",
+        "fern_seedling": "Plántula de Helecho",
         "flowers": "Flores",
+        "grass_seedling": "Plántula de Pasto",
         "grasspatch": "Parche de pasto",
         "grasstuft": "Mata de pasto",
         "heather": "Brezo",
         "hemp": "Planta de cáñamo",
         "henbane": "Beleño",
+        "herb_seedling": "Plántula de Hierba",
         "hickory": "Nogal americano",
         "hogweed": "Hierba gigante (hogweed)",
         "ice": "Hielo",
@@ -5182,6 +5276,7 @@
         "scrollcoral": "Coral pergamino",
         "seagrass": "Hierba marina",
         "seaweed": "Alga marina",
+        "seedlingtarget": "{0}: {1}",
         "spookytree": "Árbol tenebroso",
         "spruce": "Pícea",
         "spruce2": "Pícea 2",
@@ -5195,9 +5290,11 @@
             "dead": "Muerta",
             "growing": "Creciendo",
             "sapling": "Brote",
+            "seedling": "Plántulas",
             "young": "Joven"
         },
         "starcoral": "Coral estrella",
+        "succulent_seedling": "Suculenta",
         "sugarbeet": "Remolacha azucarera",
         "tentacletree": "Árbol tentáculo",
         "tomato": "Planta de tomate",
@@ -5205,6 +5302,7 @@
         "treetrunkhollow": "Tronco de árbol (hueco)",
         "tubesponge": "Esponja tubular",
         "waterlily": "Lirio de agua",
+        "waterlily_seedling": "Plántula de Lirio de agua",
         "waterlilyleaf": "Lirio de agua (hoja)",
         "watermelon": "Sandía",
         "weepingbeech": "Haya llorona",
@@ -5266,14 +5364,32 @@
             }
         },
         "areaselect": {
+            "clearterrain": "Limpiar terreno",
+            "delete": "Limpiar / eliminar",
+            "editend": "Editar punto final",
+            "editstart": "Editar punto inicial",
+            "gridoff": "Desactivar cuadrícula",
+            "gridon": "Activar cuadrícula",
             "hidepivot": "Ocultar pivote",
+            "material": "Seleccionar material",
+            "removeelements": "Eliminar elementos",
             "reset": "Restablecer selección",
             "save": "Guardar",
-            "showpivot": "Editar pivote"
+            "showpivot": "Editar pivote",
+            "switchcorner": "Cambiar esquina",
+            "tooltips": {
+                "clearterrain": "Elimina todo el terreno en la selección (lo rellena con aire)",
+                "grid": "Sin la cuadrícula, la selección no queda bloqueada a la cuadrícula de bloques",
+                "material": "Abre la selección de texturas",
+                "removeelements": "Elimina todos los elementos de construcción, objetos, plantas e ítems en la selección",
+                "reset": "Elimina el punto inicial y el punto final",
+                "switchcorner": "Cambia el punto que se mueve con las teclas de movimiento y se define con la acción principal"
+            }
         },
         "back": "Atrás",
         "building": {
             "advancedmenu": "Avanzado",
+            "arcmode": "Ubicación del arco\n<#FFFF00>{0}<#FFFFFF>",
             "basicmenu": "Menú básico",
             "collisions": "Colisiones\n<#FFFF00>{0}<#FFFFFF>",
             "currentprecision": "Precisión actual",
@@ -5299,30 +5415,47 @@
             "savepresetnameheader": "Introduce un nombre para el preajuste",
             "scaleprecision": "Precisión de escala\n<#FFFF00>{0}<#FFFFFF>",
             "surfaceedit": "Modo de edición de superficie\n<#FFFF00>{0}<#FFFFFF>",
+            "terrainmode": "Seguimiento del terreno\n<#FFFF00>{0}<#FFFFFF>",
             "texturealignment": "Alineación de textura\n<#FFFF00>{0}<#FFFFFF>",
             "texturescale": "Escala de textura\n<#FFFF00>{0}<#FFFFFF>",
+            "tools": "Herramientas de construcción",
             "tooltips": {
                 "advancedmenu": "Cambia al menú de construcción avanzado, que ofrece más control.\n\n<color=yellow>¡Solo deberías hacerlo una vez que estés familiarizado con el sistema de construcción!</color>",
+                "arcmode": "Activa o desactiva la colocación en arco. Si está habilitada, al arrastrar se coloca una fila de elementos a lo largo de un arco en lugar de una línea recta: mantén presionadas las teclas <b>\"{0}\"</b> y apunta al punto final.\n\nTambién puedes presionar <b>\"{1}\"</b> para activar o desactivar la colocación en arco",
+				"arcmodenokey": "Activa o desactiva la colocación en arco. Si está habilitada, al arrastrar se coloca una fila de elementos a lo largo de un arco en lugar de una línea recta: mantén presionadas las teclas <b>\"{0}\"</b> y apunta al punto final",
                 "basicmenu": "Regresa al menú de construcción básico",
                 "collisions": "Activa o desactiva la colisión para este elemento. Si se desactiva, el elemento se colocará con su punto central en la ubicación que estás mirando.\n\nHabilitado por defecto",
                 "flip": "Refleja / voltea el elemento.\n\nTambién puedes presionar <b>\"{0}\"</b> para voltearlo",
+                "flipgamepad": "Refleja o voltea el elemento.\n\nEn el control de videojuegos, la función de volteo solo está disponible a través de este menú de construcción (<b>\"{0}\"</b>)",
                 "grid": "Activa o desactiva la cuadrícula. Si está habilitada, el elemento siempre se ajusta a la cuadrícula fija.\n\nPuedes cambiar el tamaño de la cuadrícula con <b>\"{0}\"</b> y <b>\"{1}\"</b>.\n\nTambién puedes presionar <b>\"{2}\"</b> para alternarla",
+                "gridgamepad": "Activa o desactiva la cuadrícula. Si la cuadrícula está activada, el elemento siempre se ajusta a la cuadrícula fija. \n\nPuedes cambiar el tamaño de la cuadrícula manteniendo presionados <b>\"{0}\"</b> y moviendo <b>\"{1}\"</b> hacia arriba o hacia abajo",
                 "loadpreset": "Permite cargar un tamaño preestablecido guardado previamente",
                 "manualplacement": "Activa o desactiva la colocación manual. Si está habilitada, el elemento ya no sigue el cursor, sino que queda bloqueado en la posición actual.\n\nPara mover el elemento bloqueado, usa las mismas teclas que se utilizan para rotar.\n\nTambién puedes presionar <b>\"{0}\"</b> para alternarlo",
+                "manualplacementgamepad": "Activa o desactiva la colocación manual. Si está habilitado, el elemento ya no seguirá a tu cursor, sino que permanecerá fijo en la posición actual.\n\nPara mover el elemento fijo, mantén presionadas las teclas <b>\"{0}\"</b> y mueve <b>\"{1}\"</b>.\n\nTambién puedes presionar <b>\"{0}\"</b> para activar o desactivar la colocación manual",
                 "modularsnapping": "Activa o desactiva el ajuste modular. Si está habilitado, el elemento se ajustará automáticamente al que estás mirando.\n\nEl punto verde (al mirar un elemento) será el pivote activo, es decir, al rotar el elemento, girará alrededor de ese punto.\n\nTambién puedes presionar <b>\"{0}\"</b> para alternarlo",
+                "modularsnappinggamepad": "Activa o desactiva el ajuste modular. Si está habilitado, el elemento se ajustará automáticamente al elemento que estés viendo en ese momento.\n\nEl punto verde (cuando miras un elemento) será entonces el pivote activo; es decir, al rotar tu elemento, este girará alrededor de este punto",
                 "movemode": "Determina cómo funciona el modo de movimiento manual (<b>{0}</b>).\n\n<align=left>\n<color=yellow>Mundo:</color> El movimiento siempre es a lo largo de los ejes fijos del mundo (predeterminado)\n\n<color=yellow>Local:</color> El movimiento sigue los ejes locales del elemento (dependen de su rotación)\n</align>",
                 "moveprecision": "Determina la precisión si el modo de movimiento manual (<b>{0}</b>) está activo",
                 "pivotmode": "Determina cómo debe funcionar el ajuste modular (<b>{0}</b>).\n\n<align=left>\n<color=yellow>Automático:</color> El pivote más cercano se selecciona automáticamente. Modo recomendado (predeterminado)\n\n<color=yellow>Manual:</color> Seleccionas el pivote activo manualmente (con las teclas <b>\"{1}\"</b> y <b>\"{2}\"</b>)\n</align>\n\nModo predeterminado: Automático (recomendado)",
+                "pivotmodegamepad": "Determina cómo debe funcionar el ajuste modular.\n\n<align=left>\n<color=yellow>Automático:</color> Se selecciona automáticamente el pivote más cercano. Modo recomendado (predeterminado)\n\n<color=yellow>Manual:</color> Seleccionas el pivote activo manualmente (manteniendo presionado <b>\"{0}\"</b> y moviendo <b>\"{1}\"</b> hacia la izquierda o hacia la derecha)\n</align>\n\nModo predeterminado: Automático (recomendado)",
                 "resetrotation": "Restablece la rotación actual del elemento\n\nTambién puedes presionar <b>\"{0}\"</b> para restablecerla",
+                "resetrotationgamepad": "Restablece la rotación actual del elemento\n\nPara rotar un elemento, mantén presionadas las teclas <b>\"{0}\"</b> y mueve <b>\"{1}\"</b>. Además, mantén presionadas las teclas <b>\"{2}\"</b> para cambiar el eje de rotación",
                 "resetsize": "Restablece el tamaño al predeterminado <nobr>{0}</nobr>\n\nTambién puedes presionar <b>\"{1}\"</b> para hacerlo",
+                "resetsizegamepad": "Restablece el tamaño predeterminado <nobr>{0}</nobr>\n\nPara cambiar el tamaño de un elemento, mantén presionada la tecla <b>\"{1}\"</b> y mueve <b>\"{2}\"</b>. Además, mantén presionada la tecla <b>\"{3}\"</b> para cambiar la altura en lugar de la profundidad",
+				"resetsizegamepadlegacy": "Restablece el tamaño predeterminado <nobr>{0}</nobr>\n\nPara cambiar el tamaño de un elemento, mantén presionado <b>\"{1}\"</b> y mueve <b>\"{2}\"</b>",
                 "rotateprecision": "Determina la precisión al rotar el elemento",
                 "rotationmode": "Determina cómo debe rotarse el elemento.\n\n<align=left>\n<color=yellow>Predeterminado:</color> Mezcla entre modo mundial y local (predeterminado)\n\n<color=yellow>Mundo:</color> La rotación siempre ocurre alrededor de los ejes del mundo, sin importar la rotación del elemento\n\n<color=yellow>Local:</color> La rotación ocurre alrededor de los ejes locales, basados en la rotación del elemento\n</align>",
                 "savepreset": "Permite guardar el tamaño actual del elemento como un preajuste que puede cargarse en cualquier momento",
                 "scaleprecision": "Determina la precisión al cambiar el tamaño del elemento",
                 "surfaceedit": "Activa/desactiva el modo avanzado de edición de superficie.\n\nPermite mover la parte superior del elemento por separado",
+                "terrainmode": "Activa o desactiva la colocación que sigue el terreno. Si está habilitada, al arrastrar se coloca una fila de elementos que sigue la superficie del terreno: mantén presionadas las teclas <b>\"{0}\"</b> y apunta al punto final.\n\nTambién puedes presionar <b>\"{1}\"</b> para activar o desactivar la colocación que sigue el terreno",
+                "terrainmodenokey": "Activa o desactiva la colocación que sigue el terreno. Si está habilitada, al arrastrar se coloca una fila de elementos que sigue la superficie del terreno: mantén presionadas las teclas <b>\"{0}\"</b> y apunta al punto final",
                 "texturealignment": "Determina la alineación de la textura, es decir, si debe seguir la rotación del elemento o tener una alineación fija del mundo",
-                "texturescale": "Determina el tamaño de la textura. Los valores más bajos hacen que se vea más grande, los más altos la hacen parecer más pequeña.\n\nValor predeterminado: 1"
-            }
+                "texturescale": "Determina el tamaño de la textura. Los valores más bajos hacen que se vea más grande, los más altos la hacen parecer más pequeña.\n\nValor predeterminado: 1",
+                "tools": "Herramientas avanzadas de construcción",
+                "trim": "Escala el elemento para que encaje entre las estructuras circundantes"
+            },
+            "trim": "Recortar"
         },
         "corpse": {
             "hide": "Ocultar cuerpo",
@@ -5367,8 +5500,13 @@
                 "texture": "Cambia la textura o material del elemento"
             }
         },
+        "general": {
+            "firstpersonview": "Vista en primera persona",
+            "thirdpersonview": "Vista en tercera persona\n(BETA)"
+        },
         "items": {
             "drop": "Soltar objeto",
+            "drophold": "Soltar objeto\n(mantener)",
             "fireworkrocket": {
                 "setoff": "Encender",
                 "setoffall": "Encender todos (cercanos)",
@@ -5399,6 +5537,10 @@
             "quickmap": "Mostrar mapa",
             "randomrotation": "Rotación aleatoria\n<#FFFF00>{0}<#FFFFFF>",
             "reequip": "Equipar objeto",
+            "smoothingtool": {
+                "level": "Nivel",
+                "smooth": "Suave"
+            },
             "tooltips": {
                 "randomrotation": "Si está activado, se aplicará una rotación aleatoria cada vez que coloques el objeto"
             },
@@ -5437,7 +5579,11 @@
             "grill": {
                 "takeall": "Tomar todo"
             },
+            "grinder": {
+                "takeall": "Tomar todos los elementos procesados"
+            },
             "light": {
+                "currentspeed": "Velocidad actual",
                 "flashing": {
                     "off": "Luz intermitente apagada",
                     "on": "Luz intermitente encendida"
@@ -5448,6 +5594,7 @@
                     "off": "Sombras desactivadas",
                     "on": "Sombras activadas"
                 },
+                "speed": "Velocidad de rotación",
                 "sync": "Sincronizar luz\n(con objeto cercano)"
             },
             "musicplayer": {
@@ -5463,7 +5610,8 @@
             },
             "paperpress": {
                 "movedown": "Bajar",
-                "moveup": "Subir"
+                "moveup": "Subir",
+                "takeall": "Toma papel"
             },
             "piano": {
                 "play": "Tocar piano"
@@ -5699,6 +5847,7 @@
             "skeletonskilled": "Esqueletos eliminados",
             "spearsthrown": "Lanzas arrojadas",
             "stonemined": "Piedra extraída",
+            "struckbylightning": "Golpeado por un rayo",
             "sulfurmined": "Azufre extraído",
             "timefishing": "Tiempo pescando",
             "timeflown": "Tiempo en modo vuelo",
@@ -5847,8 +5996,7 @@
                         "selectbutton": "SELECCIONAR PLANO"
                     }
                 }
-            },
-            "size": "Tamaño: {0} x {1} x {2}"
+            }
         },
         "color": {
             "painttool": {
@@ -5909,6 +6057,7 @@
                 "buttoncontainer": {
                     "quitbutton": "Salir",
                     "sendbutton": "Enviar informe",
+                    "sendreportbutton": "Enviar informe",
                     "visitforumbutton": "Visitar foro"
                 }
             }
@@ -6014,6 +6163,15 @@
                 },
                 "settingscontainer": {
                     "advancedsettingsheader": "<smallcaps>Configuración avanzada</smallcaps>",
+                    "caves": {
+						"column1": {
+							"cavelegacygeneration": "Generación heredada de cuevas"
+						},
+						"column2": {
+							"disablecavebreachestoggle": "Desactivar grietas en la superficie"
+						}
+					},  
+                    "cavesheader": "Configuración de cuevas",  
                     "oreheader": "Configuración de minerales",
                     "ores": {
                         "column1": {
@@ -6051,6 +6209,48 @@
                     "respawnlabel": "Selecciona un punto de aparición"
                 }
             }
+        },
+        "deletenpcsmessagebox": {
+            "category": "Categoría",
+            "categoryall": "Todas",
+            "categoryanimals": "Animales",
+            "categoryhumans": "Humanos",
+            "categoryskeletons": "Esqueletos",
+            "contact": "Contacto con jugador",
+            "contactany": "Cualquiera",
+            "contacthint": "Cuenta como contacto: domesticar, alimentar, atar con correa, ordeñar o cualquier otra interacción con un jugador",
+            "contactnever": "Nunca tocado por un jugador",
+            "contactyes": "Tocado por un jugador",
+            "counting": "Contando PNJ coincidentes...",
+            "countunknown": "PNJ coincidentes: desconocido",
+            "deletebutton": "Eliminar",
+            "exclude": "Excluir",
+            "excludeleashed": "Atados con correa",
+            "excludelocked": "Bloqueados",
+            "excludenamed": "Nombrados",
+            "excludepregnant": "Embarazadas",
+            "header": "- ELIMINAR PNJ -",
+            "idle": "Último contacto con jugador hace más de",
+            "idlehint": "días (0 = cualquiera, tiempo activo del servidor)",
+            "matches": "PNJ coincidentes: {0}",
+            "radius": "Rango a tu alrededor",
+            "radiushint": "bloques (0 = mundo entero)",
+            "spawned": "Aparecido hace más de",
+            "spawnedhint": "días (0 = cualquiera)",
+            "taming": "Domesticación",
+            "tamingany": "Cualquiera",
+            "tamingbelow": "Domesticación bajo el umbral",
+            "tamingbelowvalue": "bajo {0}",
+            "tamingtamed": "Solo domesticados",
+            "taminguntamed": "Solo no domesticados",
+            "type": "Tipo",
+            "typeall": "Todos",
+            "typesall": "Todos",
+            "typesheader": "Seleccionar tipos de PNJ",
+            "typesmore": "+{0} más",
+            "typesnone": "Ninguno",
+            "typesselect": "Seleccionar...",
+            "warning": "No hay filtros activos: ¡se eliminarán TODOS los PNJ del mundo!"
         },
         "edit": {
             "color": {
@@ -6110,28 +6310,65 @@
             }
         },
         "filebrowser": {
+            "accessdenied": "No se puede abrir esta carpeta",
+            "checksumindicator": "Verificando archivo...",
+            "column": {
+                "modified": "Modificado",
+                "name": "Nombre",
+                "size": "Tamaño",
+                "type": "Tipo"
+            },
             "created": "Creado: {0}",
             "directory": {
                 "root": "Raíz",
                 "rootwin": "Este equipo"
             },
-            "header": "Selecciona un archivo...",
-            "images": {
-                "header": "Selecciona una imagen que quieras subir"
+            "drivelocked": "Esta unidad está bloqueada",
+            "drivenotready": "Esta unidad no está lista",
+            "drives": "Unidades",
+            "favorites": "Favoritos",
+            "file": "Archivo:",
+            "filter": {
+                "all": "Todos los archivos"
             },
-            "size": "Tamaño: {0} bytes"
-        },
-        "fov": {
-            "screen": {
-                "fovsettingscontainer": {
-                    "crosshaircontainer": {
-                        "crosshairlabel": "Mira"
-                    },
-                    "headercontainer": {
-                        "headerlabel": "Ajuste de vista"
-                    }
-                }
-            }
+            "gamepadhint": {
+                "back": "Atrás",
+                "cancel": "Cancelar",
+                "forward": "Adelante",
+                "open": "Abrir / Seleccionar",
+                "up": "Carpeta superior"
+            },
+            "header": "Seleccioná un archivo...",
+            "images": {
+                "header": "Seleccioná una imagen para subir"
+            },
+            "info": {
+                "created": "Creado",
+                "invalidimage": "Imagen no válida",
+                "modified": "Modificado",
+                "resolution": "Resolución",
+                "size": "Tamaño",
+                "type": "Tipo"
+            },
+            "place": {
+                "desktop": "Escritorio",
+                "documents": "Documentos",
+                "downloads": "Descargas",
+                "home": "Inicio",
+                "pictures": "Imágenes"
+            },
+            "places": "Lugares",
+            "size": "Tamaño: {0} bytes",
+            "status": "{0} carpetas, {1} archivos",
+            "statusdrives": "{0} unidades",
+            "statushidden": "({0} ocultos)",
+            "type": {
+                "drive": "Unidad",
+                "drivelocked": "Bloqueada",
+                "drivenotready": "No lista",
+                "folder": "Carpeta"
+            },
+            "uploadindicator": "Subiendo archivo..."
         },
         "general": {
             "cannotpausemp": "No podés pausar el juego en multijugador",
@@ -6191,42 +6428,125 @@
             }
         },
         "help": {
+            "areas": {
+                "context": "Mantené presionado para abrir el <color=#8DF1FF>menú radial de área</color>",
+                "delete": "Acción de eliminación de la herramienta (ej. limpiar terreno, eliminar elementos)",
+                "grid": "Activa o desactiva la <color=#FEAEAE>cuadrícula</color> (si la herramienta lo soporta). Sin la cuadrícula, la selección no queda bloqueada a la cuadrícula de bloques",
+                "header": "Ayuda: Selección de área",
+                "plusminus": "Mueve la esquina activa arriba/abajo en 4 pasos",
+                "primary": "Define el punto inicial en la mira, luego el punto final",
+                "reset": "Restablece la selección. Si se mantiene <color=#FFA61A>mover</color>, esto restablece la rotación en su lugar",
+                "secondary": "Ejecuta la acción de la herramienta actual (ej. rellenar, eliminar, guardar)"
+            },
             "areaselector": {
                 "clearselection": "Limpiar selección"
             },
             "buildingradialmenu": {
-                "collisions": "Activa o desactiva las colisiones. Si las colisiones están desactivadas, el centro del elemento de construcción siempre estará exactamente en la posición de tu cursor",
-                "flip": "Invierte / refleja el elemento de construcción",
-                "loadpreset": "Carga un tamaño preestablecido guardado previamente en el disco",
-                "moveprecision": "Cambia el paso de movimiento durante la colocación manual.\nIgual que el comando de consola \"setp\"",
-                "pivotmode": "Alterna entre colocación automática y manual del punto de pivote. En modo automático, el juego intenta encontrar el pivote más adecuado al que el elemento podría ajustarse. En modo manual, podés definir el pivote activo manualmente (ver controles para las teclas \"Siguiente Pivote\" y \"Pivote Anterior\").\n\nPor defecto, el modo automático está activo",
-                "rotateprecision": "Cambia el paso de rotación, es decir, cuántos grados rota el elemento por clic.\nIgual que el comando de consola \"setp\"",
-                "rotationmode": "Cambia el modo de rotación: En el modo \"Mundo\", el elemento siempre rota alrededor de los ejes fijos del mundo. En el modo \"Local\", los ejes de rotación giran con el elemento. El modo \"Predeterminado\" es una mezcla de ambos",
+                "collisions": "Activa o desactiva las colisiones. Si las colisiones están desactivadas, el centro del elemento de construcción siempre está exactamente en la posición de tu cursor",
+                "flip": "Voltea/espeja el elemento de construcción",
+                "loadpreset": "Carga un preset de tamaño previamente guardado desde el disco",
+                "moveprecision": "Cambia el tamaño del paso de movimiento durante el posicionamiento manual.\nIgual que el comando de consola \"setp\"",
+                "pivotmode": "Alterna entre colocación automática y manual del pivote. En modo automático, el juego intenta encontrar el pivote más apropiado al que el elemento pueda ajustarse. En modo manual, en cambio, podés definir el pivote activo manualmente (ver controles para las teclas \"Siguiente pivote\" y \"Pivote anterior\").\n\nPor defecto, el modo automático está activo",
+                "rotateprecision": "Cambia el tamaño del paso de rotación, es decir, cuántos grados rotás el elemento por clic.\nIgual que el comando de consola \"setr\"",
+                "rotationmode": "Cambia el modo de rotación: En modo de rotación \"Mundo\", el elemento siempre rota alrededor de ejes fijos del mundo. En modo de rotación \"Local\", los ejes de rotación rotan con el elemento. El modo \"Predeterminado\" es una mezcla de ambos modos",
                 "savepreset": "Guarda el tamaño actual del elemento de construcción en el disco",
-                "scaleprecision": "Cambia el paso de escala, es decir, cuánto se redimensiona el elemento por clic.\nIgual que el comando de consola \"setl\"",
-                "texturescale": "Cambia la escala/teselado de la textura. Si elegís 0.5, por ejemplo, la textura aparece al doble de tamaño, etc."
+                "scaleprecision": "Cambia el tamaño del paso de escala, es decir, cuánto se redimensiona el elemento por clic.\nIgual que el comando de consola \"setl\"",
+                "texturescale": "Cambia la escala/mosaico de la textura. Si elegís 0.5, por ejemplo, la textura aparece a la mitad de tamaño, etc."
             },
             "constructions": {
-                "adaptto": "Adapta el tamaño y la rotación del elemento al elemento del mundo que estás mirando",
-                "button": "Presioná para ver ayuda",
+                "adaptto": "Adapta el tamaño y rotación del elemento al elemento del mundo que estás mirando actualmente",
+                "arc": {
+                    "angle": "Cambiar ángulo del arco",
+                    "direction": "Cambiar dirección del arco",
+                    "gamepad": "Mantené + \"{0}\" arriba/abajo: ángulo del arco, izquierda/derecha: dirección del arco"
+                },
+                "button": "Presioná para mostrar ayuda",
                 "context": "Mantené presionado para abrir el <color=#8DF1FF>menú radial de construcción</color>",
-                "flip": "Invierte / refleja el elemento de construcción",
-                "grid": "Activa o desactiva la <color=#FEAEAE>cuadrícula</color>. Sin la cuadrícula podés colocar libremente el elemento, de lo contrario se ajusta automáticamente a la cuadrícula",
-                "header": "Ayuda: Elementos de Construcción",
-                "manual": "Activa o desactiva la <color=#FFA61A>colocación manual</color>, es decir, la posibilidad de mover el elemento con las teclas de movimiento.\n<size=50%> </size>\nMantené este botón para <color=orange>rotar</color> el elemento mientras la colocación manual está activa",
-                "modular": "Activa o desactiva el <color=#BEFAA4>ajuste modular de pivote</color>, es decir, el elemento se ajusta automáticamente a otro elemento",
-                "move": "<color=orange>Rota</color> el elemento alrededor de los ejes <color=#5C8EFF>X</color>, <color=green>Y</color> y <color=yellow>Z</color>.\n<size=50%> </size>\nSi el <color=#D164FF>botón de redimensionar</color> está presionado, esto redimensiona el elemento en su lugar.\n<size=50%> </size>\nSi el <color=red>modo de edición de superficie</color> está activo, solo mueve o redimensiona la parte superior del elemento",
-                "plusminus": "Si la <color=#FEAEAE>cuadrícula</color> está activa, cambia el tamaño de la cuadrícula.\n<size=50%> </size>\nDe lo contrario, si el <color=#D164FF>botón de redimensionar</color> está presionado, usá estos botones para redimensionar el elemento proporcionalmente",
+                "flip": "Espeja/voltea el elemento de construcción",
+                "grid": "Activa o desactiva la <color=#FEAEAE>cuadrícula</color>. Sin la cuadrícula, podés colocar el elemento libremente, de lo contrario se ajusta automáticamente a la cuadrícula",
+                "header": "Ayuda: Elementos de construcción",
+                "manual": "Activa o desactiva el <color=#FFA61A>posicionamiento manual</color>, es decir, la capacidad de mover el elemento con las teclas de movimiento. \n<size=50%> </size>\nMantené presionado este botón para <color=orange>rotar</color> el elemento mientras el posicionamiento manual está activo",
+                "modular": "Activa o desactiva el <color=#BEFAA4>ajuste modular de pivotes</color>, es decir, el elemento se ajusta automáticamente a otro elemento",
+                "move": "<color=orange>Rota</color> el elemento alrededor del eje <color=#5C8EFF>X</color>, <color=green>Y</color> y <color=yellow>Z</color>. \n<size=50%> </size>\nSi el <color=#D164FF>botón de redimensionar</color> está presionado, esto redimensiona el elemento en su lugar. \n<size=50%> </size>\nSi la <color=red>edición de superficie</color> está activa, esto solo mueve o redimensiona el lado superior del elemento",
+                "plusminus": "Si la <color=#FEAEAE>cuadrícula</color> está activa, esto cambia el tamaño de la cuadrícula.\n<size=50%> </size>\nDe lo contrario, si el <color=#D164FF>botón de redimensionar</color> está presionado, usá estos botones para redimensionar el elemento proporcionalmente",
                 "previousnextpivot": "Si el <color=#BEFAA4>ajuste modular</color> está activo y el modo de pivote está en manual (ver <color=#8DF1FF>menú radial de construcción</color>), esto selecciona el pivote anterior/siguiente",
                 "primary": "Mantené presionado para colocar múltiples elementos en fila",
-                "reset": "Restablece la rotación. Si el <color=#D164FF>botón de redimensionar</color> está presionado, restablece el tamaño actual",
-                "resize": "Mantené este botón para <color=#D164FF>redimensionar</color> el elemento",
+                "reset": "Restablece la rotación. Si el <color=#D164FF>botón de redimensionar</color> está presionado, esto restablece la escala actual en su lugar",
+                "resize": "Mantené presionado este botón para <color=#D164FF>redimensionar</color> el elemento",
                 "secondary": "Presioná para colocar el elemento en la posición actual",
-                "surfaceedit": "Activa o desactiva el <color=red>modo de edición de superficie</color>. En este modo podés mover o redimensionar el lado resaltado del elemento de forma independiente"
+                "surfaceedit": "Activa o desactiva el <color=red>modo de edición de superficie</color>. En este modo podés mover o redimensionar el lado resaltado de un elemento independientemente",
+                "terrain": {
+                    "gamepad": "Mantené + \"{0}\" arriba/abajo: suavizado, izquierda/derecha: profundidad máxima de hundimiento",
+                    "smoothing": "Cambiar suavizado",
+                    "tolerance": "Cambiar profundidad máxima de hundimiento"
+                }
             },
             "edit": {
                 "radialmenu": "Mostrar opciones (MANTENER)",
                 "repeatcontinuous": "Repetir última acción (MANTENER)"
+            },
+            "gamepad": {
+                "areamanual": {
+                    "summary": "<color=#FFA61A>Mover</color> la selección",
+                    "text": "Mantené y mové el stick para <color=#FFA61A>mover</color> toda la selección sin cambiar su tamaño",
+                    "title": "Mover selección"
+                },
+                "areamove": "Mientras se mantiene una dirección del D-pad, el stick <color=#D164FF>mueve una esquina</color>, <color=#FFA61A>mueve</color> o <color=#FFD83D>rota</color> la selección o cambia valores (ver abajo)",
+                "areamovebuttons": "Mientras se mantiene un botón modificador, el stick <color=#D164FF>mueve una esquina</color>, <color=#FFA61A>mueve</color> o <color=#FFD83D>rota</color> la selección o cambia valores (ver abajo)",
+                "arearesetstick": "Presioná el stick para restablecer la selección. Si se mantiene <color=#FFA61A>mover</color>, esto restablece la rotación en su lugar",
+                "arearesize": {
+                    "summary": "<color=#D164FF>Mover una esquina</color> (tocar: cambiar esquina)",
+                    "text": "Tocá para alternar entre el punto inicial y el punto final.\nMantené y mové el stick para <color=#D164FF>mover la esquina activa</color>",
+                    "title": "Mover esquina"
+                },
+                "arearotate": {
+                    "summary": "<color=#FFD83D>Rotar</color> la selección",
+                    "text": "Mantené y mové el stick hacia los costados para <color=#FFD83D>rotar</color> la selección.\n¡Tené en cuenta que no todas las herramientas soportan rotación!"
+                },
+                "areavalues": {
+                    "height": "Mover la esquina activa arriba/abajo en 4 pasos",
+                    "material": "Material anterior/siguiente (áreas de terreno y agua)",
+                    "summary": "Cambiar altura en 4 pasos o material"
+                },
+                "changeaxis": "Mientras se mantiene una dirección del D-pad, esto cambia el eje en su lugar",
+                "changeaxisbuttons": "Mientras se mantiene un botón modificador, esto cambia el eje en su lugar",
+                "close": "Cerrar",
+                "journal": "(mantener) Diario",
+                "journalkey": "Tocá para cerrar esta ayuda\nMantené para abrir el diario",
+                "manual": {
+                    "axis": "Mover arriba/abajo",
+                    "summary": "<color=#FFA61A>Mover</color> el elemento (tocar: bloquear/desbloquear)",
+                    "text": "Tocá para bloquear el elemento en su posición actual (tocá de nuevo para desbloquear).\nMantené y mové el stick para <color=#FFA61A>mover</color> el elemento bloqueado",
+                    "title": "Posicionamiento manual"
+                },
+                "modifiers": "Mantené una dirección y mové <b>\"{0}\"</b>:",
+                "modifiersbuttons": "Mantené uno de estos botones y mové <b>\"{0}\"</b>:",
+                "move": "Mientras se mantiene una dirección del D-pad, el stick <color=#FFA61A>mueve</color>, <color=#FFD83D>rota</color> o <color=#D164FF>redimensiona</color> el elemento o cambia valores (ver abajo)",
+                "movebuttons": "Mientras se mantiene un botón modificador, el stick <color=#FFA61A>mueve</color>, <color=#FFD83D>rota</color> o <color=#D164FF>redimensiona</color> el elemento o cambia valores (ver abajo)",
+                "radialmenu": "Solo disponible en el <color=#8DF1FF>menú radial de construcción</color>",
+                "resetstick": "Presioná el stick para restablecer la rotación. Si se mantiene <color=#D164FF>redimensionar</color>, esto restablece el tamaño en su lugar",
+                "resize": {
+                    "axis": "Altura en lugar de profundidad",
+                    "reset": "Restablecer tamaño",
+                    "summary": "<color=#D164FF>Redimensionar</color> el elemento",
+                    "text": "Mantené y mové el stick para <color=#D164FF>redimensionar</color> el elemento (ancho y profundidad).\nSi la <color=#FF4A3A>edición de superficie</color> está activa, solo se redimensiona el lado superior",
+                    "textobjects": "Mantené y mové el stick para <color=#D164FF>redimensionar</color> el elemento (ancho y profundidad).\n¡Tené en cuenta que no todos los objetos pueden redimensionarse!",
+                    "title": "Redimensionar"
+                },
+                "rotate": {
+                    "axis": "Rotar alrededor del eje <color=#FFFF00>Z</color>",
+                    "reset": "Restablecer rotación",
+                    "summary": "<color=#FFD83D>Rotar</color> el elemento",
+                    "text": "Mantené y mové el stick para <color=#FFD83D>rotar</color> el elemento alrededor de los ejes <color=#5C8EFF>X</color> e <color=#3DDC3D>Y</color>",
+                    "title": "Rotar"
+                },
+                "values": {
+                    "grid": "Tamaño de <color=#FEAEAE>cuadrícula</color> (si la cuadrícula está activa)",
+                    "pivot": "Pivote anterior/siguiente (<color=#BEFAA4>ajuste modular</color>, modo de pivote manual)",
+                    "summary": "Cambiar tamaño de cuadrícula o pivote",
+                    "text": "Mantené y mové el stick para cambiar valores",
+                    "title": "Cambiar valores"
+                }
             },
             "items": {
                 "bottle": {
@@ -6244,14 +6564,18 @@
                     "cut": "Cortar pan"
                 },
                 "bucket": {
-                    "milk": "Leche",
+                    "milk": "Ordeñar",
                     "pour": "Verter",
                     "refill": "Rellenar"
                 },
                 "climbingrope": {
                     "climb": "Escalar",
-                    "release": "Soltar gancho",
+                    "release": "Liberar gancho",
                     "throw": "Lanzar"
+                },
+                "clock": {
+                    "inspect": "Mirar reloj",
+                    "lower": "Bajar reloj"
                 },
                 "coconut": {
                     "cut": "Cortar coco"
@@ -6266,7 +6590,7 @@
                     "cut": "Cortar pescado"
                 },
                 "fishingrod": {
-                    "abort": "Cancelar",
+                    "abort": "Abortar",
                     "cast": "Lanzar línea",
                     "reelin": "Recoger (MANTENER)"
                 },
@@ -6277,22 +6601,22 @@
                 "grapplinggun": {
                     "cut": "Cortar cuerda",
                     "pull": "Tirar",
-                    "release": "Soltar gancho",
+                    "release": "Liberar gancho",
                     "shoot": "Disparar gancho"
                 },
                 "grass": {
-                    "grassheight": "Cambiar altura del pasto",
+                    "grassheight": "Cambiar altura del césped",
                     "options": "Mostrar opciones",
-                    "place": "Colocar pasto"
+                    "place": "Colocar césped"
                 },
                 "holdinteractionforoptions": "Abrir configuración (MANTENER)",
                 "knife": {
-                    "gutanimal": "Desollar animal (MANTENER)",
+                    "gutanimal": "Destripar cadáver de animal (MANTENER)",
                     "tanningrack": "Procesar a cuero (MANTENER)"
                 },
                 "lettuce": {
-					"cut": "Romper la lechuga"
-				},
+                    "cut": "Desgarrar lechuga"
+                },
                 "map": {
                     "hidecursor": "Ocultar cursor",
                     "lowermap": "Bajar mapa",
@@ -6301,7 +6625,7 @@
                 },
                 "measuringtape": {
                     "lock": "Bloquear cinta métrica",
-                    "unlock": "Soltar cinta métrica"
+                    "unlock": "Liberar cinta métrica"
                 },
                 "oredetector": {
                     "changetargetore": "Cambiar mineral objetivo"
@@ -6314,19 +6638,25 @@
                     "select": "Seleccionar imagen"
                 },
                 "rake": {
-                    "primary": "Alisar suelo (bajar)",
-                    "secondary": "Alisar suelo (subir)"
+                    "level": "Nivelar suelo",
+                    "primary": "Suavizar suelo (bajar)",
+                    "secondary": "Suavizar suelo (subir)"
                 },
                 "rope": {
-                    "catchnpc": "Atrapar animal",
+                    "catchnpc": "Capturar animal",
                     "pullnpc": "Tirar",
-                    "releasenpc": "Soltar"
+                    "releasenpc": "Liberar"
                 },
                 "saddle": {
-                    "attach": "Colocar (Montura)"
+                    "attach": "Enganchar (Montura)"
                 },
                 "shears": {
                     "shearsheep": "Esquilar oveja"
+                },
+                "sledgehammer": {
+                    "level": "Nivelar piedra",
+                    "primary": "Suavizar piedra (bajar)",
+                    "secondary": "Suavizar piedra (subir)"
                 },
                 "terrain": {
                     "options": "Mostrar opciones",
@@ -6350,40 +6680,44 @@
                     "sharpenandrepair": "Afilar y reparar arma (MANTENER)"
                 }
             },
+            "messagebox": {
+                "lookaround": "Mantené {0} para mirar alrededor",
+                "lookaroundgamepad": "Mové {0} para mirar alrededor"
+            },
             "npc": {
-				"pet": "Animal de compañía"
-			},
+                "pet": "Acariciar animal"
+            },
             "objects": {
                 "header": "Ayuda: Objetos",
-                "modular": "Activa o desactiva el <color=#BEFAA4>ajuste modular de pivote</color>, es decir, el objeto se ajusta automáticamente a otro. \n¡Solo compatible con ciertos objetos!",
-                "resize": "Mantené este botón para <color=#D164FF>redimensionar</color> el objeto. ¡No todos los objetos pueden ser redimensionados!"
+                "modular": "Activa o desactiva el <color=#BEFAA4>ajuste modular de pivotes</color>, es decir, el elemento se ajusta automáticamente a otro elemento. \n¡Solo soportado por ciertos objetos!",
+                "resize": "Mantené presionado este botón para <color=#D164FF>redimensionar</color> el elemento. ¡Tené en cuenta que no todos los objetos pueden redimensionarse!"
             },
             "place": {
                 "plantselection": "Selección de plantas",
                 "radialmenu": "Mostrar opciones (MANTENER)",
-                "textureselection": "Selección de textura"
+                "textureselection": "Selección de texturas"
             },
             "remove": {
                 "removeelements": "Eliminar elementos",
-                "setfilter": "Establecer filtro"
+                "setfilter": "Definir filtro"
             },
             "richtext": {
                 "bold": {
-                    "example": "Este texto está en negrita",
+                    "example": "Este es texto en negrita",
                     "tag": "<b>{0}</b>"
                 },
                 "color": {
-                    "example": "Este texto está coloreado (admite nombres y colores hexadecimales)",
+                    "example": "Este es texto coloreado (admite nombres de colores y colores hexadecimales)",
                     "tag": "<color=yellow>{0}</color>"
                 },
-                "header": "Ayuda de formato (Rich Text)",
-                "info": "Estos son los tags compatibles de rich-text que podés aplicar a tu texto.\nPodés aplicarlos también a partes del texto y usar tantos como quieras.\n\nPara obtener una vista previa, mantené presionado el \"Botón de Vista Previa\".",
+                "header": "Ayuda de formato (Texto enriquecido)",
+                "info": "Estas son las etiquetas de texto enriquecido compatibles que podés aplicar a tu texto. \nTambién podés aplicarlas a partes de tu texto y usar tantas etiquetas como quieras.\n\nPara obtener una vista previa del texto final, podés mantener presionado el \"botón de vista previa\".",
                 "italic": {
-                    "example": "Este texto está en cursiva",
+                    "example": "Este es texto en cursiva",
                     "tag": "<i>{0}</i>"
                 },
                 "linebreak": {
-                    "example": "Agregá saltos de línea con <noparse><br> o \\\\n</noparse>",
+                    "example": "Agregar saltos de línea con <noparse><br> o \\\\n</noparse>",
                     "tag": "{0}"
                 },
                 "rotate": {
@@ -6399,20 +6733,32 @@
                     "tag": "<smallcaps>{0}</smallcaps>"
                 },
                 "sprite": {
-                    "example": "<noparse><sprite=1> Muestra un emoji",
+                    "example": "<noparse><sprite=1> Muestra un emoji ",
                     "tag": "{0} <sprite=1>"
                 },
                 "strikethrough": {
-                    "example": "Este texto está tachado",
+                    "example": "Este es texto tachado",
                     "tag": "<s>{0}</s>"
                 },
                 "underline": {
-                    "example": "Este texto está subrayado",
+                    "example": "Este es texto subrayado",
                     "tag": "<u>{0}</u>"
                 }
             },
+            "terrain": {
+                "add": "Agregar terreno",
+                "addwater": "Agregar agua",
+                "lower": "Bajar terreno",
+                "paint": "Pintar terreno",
+                "paintwater": "Pintar agua",
+                "raise": "Subir terreno",
+                "smoothlower": "Suavizar (bajar)",
+                "smoothraise": "Suavizar (subir)",
+                "subtract": "Eliminar terreno",
+                "subtractwater": "Eliminar agua"
+            },
             "vehicle": {
-                "changegear": "Bajar/subir cambio",
+                "changegear": "Cambiar marcha abajo/arriba",
                 "changesail": "Subir/bajar vela",
                 "changesailangle": "Cambiar ángulo de vela",
                 "changeseat": "Cambiar asiento",
@@ -6463,6 +6809,22 @@
                     "messageto": "-> MP a {0}:",
                     "playernotfound": "¡Jugador {0} no encontrado!"
                 }
+            },
+            "compass": {
+				"e": "E",
+				"n": "N",
+				"ne": "NE",
+				"nw": "NO",
+				"s": "S",
+				"se": "SE",
+				"sw": "SO",
+				"w": "O"
+			},
+            "pianosheet": {
+                "controls": "Tab: Abrir   Izquierda/Derecha: Saltar nota   Arriba/Abajo: Línea   Backspace: Reiniciar   Delete: Cerrar",
+                "finished": "¡Bien tocado!   Backspace: Tocar de nuevo   Tab: Abrir otra partitura",
+                "open": "Tab: Abrir partitura",
+                "progress": "Línea {0} de {1}"
             },
             "screen": {
                 "hudcontainer": {
@@ -6594,6 +6956,18 @@
         "inventory": {
             "chestheader": "Cofre",
             "chestheaderwithname": "Cofre: {0}",
+            "gamepadhint": {
+				"cancel": "Cancelar",
+				"close": "Cerrar",
+				"crafting": "Creación",
+				"journal": "Diario",
+				"navigate": "Navegar",
+				"options": "Opciones de objeto",
+				"pickup": "Recoger",
+				"putdown": "Dejar",
+				"quickmove": "Movimiento rápido",
+				"target": "Elegir objetivo"
+			},
             "goldbalance": "{0} Oro",
             "inventoryheader": "Inventario",
             "inventoryheaderwithname": "{0} (Inventario)",
@@ -7341,6 +7715,7 @@
         },
         "multiplayer": {
             "connectto": {
+                "addfavorite": "Agregar también a Favoritos",
                 "connect": "Conectar",
                 "header": "Conectar a una IP..."
             },
@@ -7553,6 +7928,29 @@
                 }
             }
         },
+        "pianosheets": {
+            "column": {
+                "composer": "Compositor",
+                "difficulty": "Dificultad",
+                "title": "Título"
+            },
+            "customonly": "Mostrar solo tus propias partituras (carpeta de partituras)",
+            "difficulty": {
+                "advanced": "Avanzado",
+                "easy": "Fácil",
+                "hard": "Difícil",
+                "medium": "Medio",
+                "moderate": "Moderado",
+                "veryeasy": "Muy fácil"
+            },
+            "empty": "No se encontraron partituras",
+            "header": "Partituras",
+            "nocustom": "Aún no tenés partituras propias.\nColocá archivos de partituras (.txt) en la carpeta de partituras, que podés abrir con el botón de carpeta en la esquina superior derecha.",
+            "openfolder": "Abrir la carpeta de partituras (colocá tus propias partituras aquí)",
+            "refresh": "Actualizar",
+            "search": "Buscar título o compositor...",
+            "status": "{0} de {1} piezas"
+        },
         "poster": {
             "buttons": {
                 "delete": "Eliminar imagen",
@@ -7692,7 +8090,8 @@
                 },
                 "headerlabel": "Selecciona los NPCs que deseas habilitar o deshabilitar"
             },
-            "headerenemies": "Enemigos y Monstruos"
+            "headerenemies": "Enemigos y Monstruos",
+            "headersea": "Criaturas marinas"
         },
         "selectpoimessagebox": {
             "buttoncontainer": {
@@ -7764,33 +8163,40 @@
             },
             "controls": {
                 "actions": "Acciones",
-                "autorun": "Auto-correr",
+                "autorun": "Correr automáticamente",
                 "blueprints": "Planos",
                 "building": "Construcción",
-                "buildingadapt": "Adaptar al elemento del mundo",
-                "buildingbackward": "Hacia atrás (Construcción)",
-                "buildingchangeshape": "Cambiar forma del bloque",
+                "buildingadapt": "Adaptar a elemento del mundo",
+                "buildingarcfollowheight": "Colocación de arco: Seguir altura objetivo",
+                "buildingarcmode": "Modo de colocación de arco",
+                "buildingbackward": "Atrás (Construcción)",
+                "buildingchangeaxis": "Cambiar eje (con D-pad)",
+                "buildingchangeshape": "Cambiar forma de bloque",
                 "buildingcontext": "Menú contextual (Construcción)",
                 "buildingdelete": "Eliminar (Construcción)",
                 "buildingdown": "Abajo (Construcción)",
                 "buildingeditsurface": "Modo de edición de superficie",
-                "buildingflip": "Voltear / Reflejar",
-                "buildingforward": "Hacia adelante (Construcción)",
-                "buildinggrid": "Grilla",
+                "buildingflip": "Voltear / Espejar",
+                "buildingforward": "Adelante (Construcción)",
+                "buildinggrid": "Cuadrícula",
                 "buildingleft": "Izquierda (Construcción)",
                 "buildingmanual": "Posicionamiento manual",
                 "buildingminus": "Menos",
-                "buildingmodular": "Construcción modular",
+                "buildingmodular": "Ajuste modular",
+                "buildingmove": "Mover elemento",
                 "buildingnextpivot": "Siguiente pivote",
                 "buildingplus": "Más",
                 "buildingpreviouspivot": "Pivote anterior",
-                "buildingreset": "Reiniciar",
+                "buildingreset": "Restablecer",
                 "buildingresize": "Redimensionar (Mantener)",
                 "buildingright": "Derecha (Construcción)",
                 "buildingrotate": "Rotar (Mantener)",
                 "buildingrotationmode": "Modo de rotación",
+                "buildingterrainmode": "Modo de colocación siguiendo terreno",
+                "buildingtrim": "Ajustar a vecinos",
                 "buildingup": "Arriba (Construcción)",
-                "changeblockshape": "Cambiar forma del bloque",
+                "buildingvaluemodifier": "Cambiar valores (Mantener, con stick)",
+                "changeblockshape": "Cambiar forma de bloque",
                 "chat": "Chat",
                 "connecteddevices": {
                     "button": "Configurar dispositivos de entrada conectados",
@@ -7799,49 +8205,57 @@
                 "console": "Consola",
                 "copyblock": "Copiar / Equipar bloque",
                 "crafting": "Crafteo",
-                "creative": "Modo Creativo",
-                "creativemodenormal": "Modo Normal",
+                "creative": "Modo creativo",
+                "creativemodecontext": "Menú contextual del modo creativo",
+                "creativemodenextsubmode": "Siguiente submodo creativo",
+                "creativemodenormal": "Modo normal",
                 "creativemodeplacement": "Herramienta de colocación",
+                "creativemodeprevioussubmode": "Submodo creativo anterior",
                 "creativemoderemoval": "Herramienta de eliminación",
                 "creativemodeterrain": "Edición de terreno",
                 "crouch": "Agacharse",
                 "crouchtoggle": "Agacharse (Alternar)",
                 "custom": "Personalizado",
                 "customcommand": "Comando de consola",
+                "customcommandplaceholder": "Ingresá un comando de consola, ej. weather clear",
                 "customcommands": "Atajos de comandos de consola",
+                "customcommandsinfo": "Acá podés definir comandos de consola que se ejecutarán al presionar una tecla.\nConsejo: Podés ejecutar varios comandos con un solo atajo separándolos con punto y coma",
                 "debug": "Vista de depuración",
                 "devices": "Dispositivos",
-                "dropitem": "Soltar ítem",
+                "dropitem": "Soltar objeto",
                 "flymode": "Modo vuelo",
                 "fpscounter": "Contador de FPS",
+                "freelook": "Vista libre (Tercera persona)",
                 "interaction": "Interacción",
                 "inventory": "Inventario",
-                "itemduplicate": "Duplicar ítem",
-                "itemplace": "Colocar ítem",
-                "itemsplit": "Dividir pila de ítems",
+                "itemcontext": "Menú contextual de objeto",
+                "itemduplicate": "Duplicar objeto",
+                "itemplace": "Colocar objeto",
+                "itemquickmove": "Movimiento rápido (inventario)",
+                "itemsplit": "Dividir pila de objetos",
                 "journal": "Diario",
                 "jump": "Saltar",
                 "key": "Tecla",
-                "listenforinput": "PRESIONA UNA NUEVA TECLA...",
+                "listenforinput": "PRESIONÁ UNA NUEVA TECLA...",
                 "look": "Mirar",
                 "map": "Mapa",
                 "menu": "Menú",
-                "misc": "Misceláneos",
+                "misc": "Varios",
                 "mouseconfined": "Limitar ratón",
                 "mouseinvert": "Invertir ratón",
                 "mousesensitivity": "Sensibilidad del ratón",
                 "mousesettings": "Configuración del ratón",
-                "move": "Moverse",
-                "movebackward": "Moverse hacia atrás",
-                "moveforward": "Moverse hacia adelante",
-                "moveleft": "Desplazarse a la izquierda",
+                "move": "Mover",
+                "movebackward": "Mover hacia atrás",
+                "moveforward": "Mover hacia adelante",
+                "moveleft": "Desplazamiento lateral izquierdo",
                 "movement": "Movimiento",
-                "moveright": "Desplazarse a la derecha",
-                "nextitem": "Ítem siguiente",
+                "moveright": "Desplazamiento lateral derecho",
+                "nextitem": "Siguiente objeto",
                 "pause": "Pausa",
                 "playerlist": "Lista de jugadores",
-                "previousitem": "Ítem anterior",
-                "primaryaction": "Acción primaria",
+                "previousitem": "Objeto anterior",
+                "primaryaction": "Acción principal",
                 "quickclock": "Reloj",
                 "quickcompass": "Brújula",
                 "quicklight": "Luz",
@@ -7849,65 +8263,147 @@
                 "rebind": "Reasignar: {0}",
                 "screenshot": "Captura de pantalla",
                 "scroll": "Desplazar",
-                "scrolldown": "Desplazar abajo",
-                "scrollspeedui": "Sensibilidad de desplazamiento en la UI",
-                "scrollup": "Desplazar arriba",
+                "scrolldown": "Desplazar hacia abajo",
+                "scrollspeedui": "Sensibilidad de desplazamiento en UI",
+                "scrollup": "Desplazar hacia arriba",
                 "secondaryaction": "Acción secundaria",
                 "sprint": "Correr",
                 "sprinttoggle": "Correr (Alternar)",
+                "stopinteraction": "Cancelar interacción",
+                "toggleview": "Alternar primera/tercera persona (BETA)",
                 "tooltips": {
                     "changeblockshape": "Atajo opcional para cambiar la forma de un bloque. Funciona con ítems equipados o en inventario mientras el cursor apunta al ítem",
                     "collision": "Este atajo entra en conflicto con \n<color=yellow>\"{0}\"</color>",
                     "copyblock": "Agrega una copia del bloque al que estás mirando al inventario (si no existe ya) y lo equipa.\nEn modo supervivencia, solo se equipa si ya lo tenés en el inventario",
                     "customcommand": "Ingresa un comando de consola y asígnalo a una tecla.\nCada vez que presiones la tecla, el comando se ejecutará",
+                    "freelook": "Mientras se mantiene presionado, la cámara puede girar libremente alrededor del jugador en tercera persona, sin que este gire el cuerpo. Al soltarlo, la cámara vuelve a situarse detrás del jugador",
                     "itemduplicate": "Atajo opcional para duplicar un ítem en el inventario (mientras el cursor está sobre él)",
                     "itemplace": "Te permite colocar el objeto que tenés equipado actualmente de forma persistente en el mundo",
                     "itemsplit": "Atajo opcional para dividir una pila de ítems (mientras el cursor está sobre ella)",
                     "quickselectblock": "Equipa un bloque idéntico al que estás mirando.\n\nEn creativo, se agrega al inventario si aún no existe",
-                    "scrollspeedui": "Velocidad de desplazamiento en listas de la interfaz"
+                    "scrollspeedui": "Velocidad de desplazamiento en listas de la interfaz",
+                    "toggleview": "Cambia entre la vista en primera y tercera persona"
                 },
-                "unequipitem": "Desequipar ítem",
-                "vehicleengine": "Encender/Apagar motor",
-                "vehiclegeardown": "Bajar marcha",
+                "uiaxis": "Cursor / navegación",
+                "uiaxisdown": "Navegar hacia abajo",
+                "uiaxisleft": "Navegar hacia la izquierda",
+                "uiaxisright": "Navegar hacia la derecha",
+                "uiaxisup": "Navegar hacia arriba",
+				"uibuttoncancel": "Cancelar / Regresar",
+                "uibuttondelete": "Eliminar",
+                "uibuttonmisc": "Acción adicional",
+                "uibuttonsubmit": "Confirmar",
+                "uiscroll": "Desplazarse",
+				"uiscrollpress": "Desplazarse y hacer clic",
+                "uitableft": "Pestaña anterior",
+                "uitabright": "Pestaña siguiente",
+                "unequipitem": "Desequipar elemento",
+                "vehicleengine": "Arrancar/apagar el motor",
+				"vehiclegeardown": "Bajar marcha",
                 "vehiclegearup": "Subir marcha",
-                "vehiclenextseat": "Cambiar asiento (Siguiente)",
-                "vehiclepreviousseat": "Cambiar asiento (Anterior)",
-                "vehicles": "Vehículos",
-                "vehiclesailleft": "Girar vela a la izquierda",
-                "vehiclesailright": "Girar vela a la derecha",
+                "vehiclenextseat": "Cambiar asiento (siguiente)",
+                "vehiclepreviousseat": "Cambiar asiento (anterior)",
+				"vehicles": "Vehículos",
+                "vehiclesailleft": "Girar la vela a la izquierda",
+                "vehiclesailright": "Girar la vela a la derecha",
                 "vehicleturbo": "Turbo",
                 "voip": "Chat de voz",
-                "voiptoggle": "Chat de voz (Alternar)",
+				"voiptoggle": "Chat de voz (Alternar)",
                 "walk": "Caminar",
                 "walktoggle": "Caminar (Alternar)",
                 "zoom": "Zoom",
                 "zoomtoggle": "Zoom (Alternar)"
             },
             "gamepad": {
-                "adaptjoystick": "Adapta el joystick como mando de juegos",
+                "adaptjoystick": "Adaptar joystick como gamepad",
                 "analogdeadzone": "Zona muerta analógica",
+                "areachangeaxis": "Área: altura en lugar de profundidad (mientras se mantiene un modificador)",
+                "areacorner": "Área: mover esquina (mantener + stick), tocar: cambiar esquina",
+                "areamenu": "Menú radial de área (mantener)",
+                "areamove": "Área: mover (mientras se mantiene un modificador)",
+                "areamovearea": "Área: mover selección completa (mantener + stick)",
+                "areareset": "Área: restablecer selección",
+                "arearotate": "Área: rotar selección (mantener + stick)",
+                "areavalues": "Área: altura ±4 / material (mantener + stick)",
+                "assign": {
+                    "becomesfree": "{0} queda libre",
+                    "body": "Elegí qué debería hacer este botón. La acción actual obtiene el botón anterior de la acción elegida a cambio.",
+                    "clear": "Limpiar botón",
+                    "confirm": "Asignar",
+                    "context": "Contexto: {0}",
+                    "doubletap": "Los atajos de doble toque permanecen sin cambios",
+                    "hold": "mantener",
+                    "previous": "Anteriormente:",
+                    "section": {
+                        "current": "ACTUALMENTE EN ESTE BOTÓN",
+                        "none": "SIN BOTÓN PROPIO",
+                        "other": "OTRAS ACCIONES (INTERCAMBIAR)"
+                    },
+                    "swap": "Intercambiar: {0} →",
+                    "title": "¿Qué debería hacer este botón?"
+                },
+                "buildingplace": "Colocar elemento",
+                "buildingplacerow": "Colocar fila (mantener)",
+                "buildingradialmenu": "Menú radial de construcción (mantener)",
+                "context": {
+                    "building": "Construcción",
+                    "creative": "Creativo",
+                    "menus": "Menús",
+                    "onfoot": "A pie",
+                    "vehicles": "Vehículos"
+                },
+                "doubletapaction": "2x: {0}",
                 "enabled": "Controlador activado",
+                "fixed": "fijo",
+                "free": "- libre -",
                 "general": "General",
+                "hint": {
+                    "back": "Atrás",
+                    "change": "Cambiar",
+                    "remove": "Eliminar"
+                },
+                "inheritnote": "Todos los demás botones se comportan como en el contexto \"{0}\".",
                 "invert": "Invertir eje Y",
+                "itemoptions": "Opciones de objeto (mantener)",
                 "joystick": "Joystick",
+                "legend": {
+                    "conflict": "Conflicto (mismo botón en el mismo contexto)",
+                    "fallback": "Las acciones sin botón propio (ej. soltar objeto, reloj, chat) son accesibles mediante un menú contextual, ver vista de lista.",
+                    "fixed": "Eje de stick (fijo)",
+                    "free": "Libre – seleccioná para asignar una acción",
+                    "inherited": "Heredado de \"{0}\""
+                },
+                "listenforinput": "PRESIONÁ UN BOTÓN EN EL GAMEPAD...",
                 "mapping": "Asignación de botones",
                 "onscreenkeyboardsize": "Tamaño del teclado en pantalla",
                 "osk": {
-					"default": "Predeterminado",
-					"steam": "Steam"
-				},
+                    "default": "Predeterminado",
+                    "steam": "Steam"
+                },
+                "protected": "El menú del juego puede moverse a otro botón, pero no puede eliminarse.",
+                "readonly": "solo vista",
+                "readonlynote": "Los controles del menú son fijos y solo se muestran aquí.",
+                "removewarning": {
+                    "body": "Sin esta asignación, las siguientes acciones ya no estarán disponibles en el gamepad:\n<color=#F0B35A>{0}</color>",
+                    "title": "¿Eliminar asignación?"
+                },
                 "rumbleintensity": "Intensidad de vibración",
-                "sensitivity": "Sensibilidad del mando",
-                "sensitivityaim": "Sensibilidad del mando (apuntar)",
+                "sensitivity": "Sensibilidad del controlador",
+                "sensitivityaim": "Sensibilidad del controlador (Apuntado)",
                 "textinput": "Entrada de texto",
                 "tooltips": {
                     "adaptjoystick": "Si está activado, los dispositivos joystick genéricos actúan como gamepads virtuales.\n\nUsá esta opción si tu gamepad es reconocido como joystick.",
-                    "analogdeadzone": "La entrada analógica por debajo de este umbral será ignorada.\n<color=yellow>Valor por defecto: 15%</color>",
-                    "defaultvalue": "Valor por defecto: {0}",
-                    "gamepadinvert": "Si está activado, el eje Y analógico se invertirá",
-                    "onscreenkeyboardsize": "Determina el tamaño del teclado en pantalla (que aparece para la entrada de texto)",
-                    "relativetobasesensitivity": "(relativo a la sensibilidad base)",
-                    "rumbleintensity": "Determina la intensidad de la vibración (que solo ocurre en ciertas situaciones). Establecelo en 0 para desactivar la vibración"
+                    "analogdeadzone": "Se ignorará cualquier entrada analógica por debajo de este umbral.\n<color=yellow>Valor predeterminado: 15%</color>",
+                    "defaultvalue": "Valor predeterminado: {0}",
+                    "gamepadinvert": "Si se activa, se invertirá el eje Y analógico",
+                    "onscreenkeyboardsize": "Determina el tamaño del teclado en pantalla (que aparece al ingresar texto)",
+                    "relativetobasesensitivity": "(relativa a la sensibilidad base)",
+                    "rumbleintensity": "Determina la intensidad de la vibración (solo se activa en ciertas situaciones). Ajustá a 0 para desactivarla"
+                },
+                "viafallback": "Disponible vía {0}",
+                "view": {
+                    "diagram": "Vista general",
+                    "list": "Lista"
                 }
             },
             "graphics": {
@@ -7921,11 +8417,14 @@
                     "smaa": "SMAA",
                     "taa": "TAA"
                 },
-                "antialiasingmode": "Anti-Aliasing",
+                "antialiasingmode": "Antialiasing",
                 "blocks": "Bloques",
                 "borderless": "Pantalla completa sin bordes",
                 "chunk": "Chunk",
                 "chunks": "Chunks",
+                "constructiontexturebase": "Resolución base",
+                "constructiontexturecache": "Tamaño de caché",
+                "constructiontexturestreaming": "Streaming de texturas de construcciones",
                 "debris": "Escombros físicos",
                 "debrisconstructions": "Escombros de construcciones",
                 "decals": "Calcomanías",
@@ -7937,37 +8436,38 @@
                 "displaymode": "Modo de pantalla",
                 "dithering": "Dithering",
                 "dlsssharpnessenabled": "Nitidez DLSS",
-                "dynamicwater": "Agua fluida",
+                "dynamicwater": "Agua en movimiento",
                 "filmgrain": "Efecto de grano de película",
                 "footprints": "Huellas",
-                "framelimiter": "Limitador de FPS",
+                "framelimiter": "Limitador de cuadros",
                 "fsrmode": "Modo FSR",
                 "fsrsharpnessenabled": "Nitidez FSR",
-                "fullscreen": "Pantalla completa",
+                "fullscreen": "Pantalla completa (exclusiva)",
                 "gpuresidentdrawer": "GPU Resident Drawer",
                 "graphicsquality": "Calidad gráfica",
-                "graphicsqualitypreset": "Preajuste gráfico",
-                "grass": "Pasto",
-                "grassocclusion": "Oclusión del pasto",
+                "graphicsqualitypreset": "Preset gráfico",
+                "grass": "Césped",
+                "grassocclusion": "Oclusión de césped",
                 "infiniteocean": "Océano infinito",
                 "keepdistantbuildingsvisible": "Mantener edificios distantes visibles",
-                "lighteffects": "Habilitar efectos de luz",
+                "lighteffects": "Activar efectos de luz",
                 "lighting": "Iluminación",
-                "lodbias": "Sesgo LOD",
-                "lodfade": "Transición suave LOD",
+                "lodbias": "LOD Bias",
+                "lodfade": "LOD Cross-Fade",
                 "lodfademodes": {
-					"animated": "Animado",
-					"dithered": "Difuminado",
-					"off": "Apagado"
-				},
+                    "animated": "Animado",
+                    "dithered": "Dithered",
+                    "off": "Desactivado"
+                },
                 "maxdebris": "Cantidad máxima de escombros",
-                "maxlightdistance": "Distancia máxima de iluminación",
-                "maxlights": "Cantidad máxima de luces",
+                "maxlightdistance": "Distancia máxima de visión de luces",
+                "maxlights": "Luces máximas",
+                "mipmapstreaming": "Mipmap-Streaming (Beta)",
                 "monitor": "Monitor",
                 "motionblur": "Desenfoque de movimiento",
                 "motionblurcamera": "Movimiento de cámara",
-                "motionblurintensity": "Intensidad del desenfoque de movimiento",
-                "npcfur": "Piel animal",
+                "motionblurintensity": "Intensidad de desenfoque de movimiento",
+                "npcfur": "Pelaje de animales",
                 "postprocessing": "Postprocesado",
                 "quality": "Calidad",
                 "raytracing": "Raytracing",
@@ -7975,94 +8475,102 @@
                 "refractions": "Refracciones",
                 "resolution": "Resolución",
                 "resolutionscale": "Escala de resolución",
-                "roughrefractions": "Refracciones borrosas (difuminadas)",
+                "roughrefractions": "Refracciones difusas (desenfoque)",
                 "screenspacereflections": "Reflejos en espacio de pantalla",
                 "screenspacereflectionsquality": "Calidad de reflejos",
-                "shadowdistance": "Distancia de sombras",
+                "shadowdistance": "Distancia de visión de sombras",
                 "shadowquality": "Calidad de sombras",
                 "shadows": "Sombras",
-                "shadowsgrass": "Sombras del pasto",
-                "shadowsterrain": "Sombras del terreno",
+                "shadowsgrass": "Sombras de césped",
+                "shadowsterrain": "Sombras de terreno",
                 "sharpness": "Nitidez",
                 "smaaquality": "Calidad SMAA",
                 "softparticles": "Partículas suaves",
-                "supersampling": "Super Sampling",
-                "taastrength": "Fuerza del enfoque TAA",
-                "terraindistanceblend": "Mezcla de distancia del terreno",
-                "terrainheightblend": "Mezcla de alturas del terreno",
+                "supersampling": "Supermuestreo",
+                "taastrength": "Intensidad de nitidez TAA",
+                "terraindistanceblend": "Mezcla de distancia de terreno",
+                "terrainheightblend": "Mezcla por altura de terreno",
                 "tessellation": "Teselación",
                 "texturequality": "Calidad de texturas",
-                "texturequalityconstructions": "Calidad de texturas (construcciones)",
-                "texturequalityterrain": "Calidad de texturas (terreno)",
+                "texturequalityconstructions": "Calidad de texturas de construcciones",
+                "texturequalityterrain": "Calidad de texturas de terreno",
                 "tooltips": {
                     "ambientocclusion": "Determina si la oclusión ambiental debe estar activa",
-                    "anisotropicfilter": "El filtrado anisotrópico reduce el desenfoque de las texturas vistas en ángulos pronunciados",
+                    "anisotropicfilter": "El filtrado anisotrópico reduce el \"desenfoque\" de las texturas cuando se ven en ángulos pronunciados",
                     "antialiasingdisabledbyupscaler": "No tiene efecto mientras DLSS o FSR estén activos",
-                    "antialiasingmode": "Determina el modo de anti-aliasing (para reducir bordes dentados).\nFXAA casi no afecta el rendimiento, y TAA/SMAA solo afectan levemente",
-                    "chunkhelp": "Este ajuste equivale a {0} chunks en la versión Java",
+                    "antialiasingmode": "Determina el modo de antialiasing (para reducir el aliasing).\nFXAA casi no impacta el rendimiento, pero TAA y SMAA también tienen un impacto bajo",
+                    "chunkhelp": "Esta configuración equivale a {0} chunks en la versión Java",
                     "chunkhelplabel": "NOTA: 1 chunk equivale a 4 chunks en la versión Java ({0} equivale a {1} chunks)",
-                    "debris": "Si está activado, la mayoría de elementos generan escombros físicos al destruirse",
-                    "debrisconstructions": "Determina si destruir construcciones también genera escombros",
-                    "decals": "Determina si las calcomanías (como agujeros de bala o huellas) serán visibles",
-                    "depthoffield": "Aplica un pequeño desenfoque a objetos y terreno lejanos",
-                    "displaymode": "Determina el modo de visualización:\n\n<color=yellow>{0}</color> - Juego en pantalla completa exclusiva\n<color=yellow>{1}</color> - Ventana completa sin bordes (recomendado)\n<color=yellow>{2}</color> - Ventana normal según la resolución",
-                    "dithering": "Activar solo para reducir el banding de color",
-                    "dynamicwater": "Determina si el agua debe ser dinámica (fluir). Si está desactivado, siempre será estática",
-                    "filmgrain": "Si está activado, se aplica un sutil efecto de grano cinematográfico",
+                    "constructiontexturebase": "Resolución de las texturas de construcción que siempre están cargadas. Solo las texturas cercanas a la cámara se cargan en la resolución más alta de la calidad de textura. Valores más altos se ven mejor a distancia media, pero necesitan más VRAM",
+                    "constructiontexturecache": "Número de texturas de construcción que pueden mostrarse en alta resolución al mismo tiempo (por tipo). Las áreas detalladas necesitan más, Auto elige un valor adecuado para tu tarjeta gráfica",
+                    "constructiontexturestreaming": "Si está activado, las texturas de construcción solo se cargan en alta resolución cerca de la cámara. Esto reduce enormemente el uso de VRAM, pero tiene un impacto menor en el tiempo de CPU",
+                    "debris": "Si está activado, la mayoría de los elementos generan escombros físicos al ser destruidos",
+                    "debrisconstructions": "Determina si destruir elementos de construcción también debe generar escombros",
+                    "decals": "Determina si las calcomanías (como agujeros de bala o huellas) deben ser visibles",
+                    "depthoffield": "Aplica un pequeño desenfoque al terreno y objetos distantes",
+                    "displaymode": "Determina el modo de pantalla:\n\n<color=orange><color=yellow>{0}</color> - el juego se ejecuta en modo de pantalla completa exclusiva\n\n<color=yellow>{1}</color> - el juego se ejecuta en una ventana de pantalla completa sin bordes (configuración recomendada). Esto puede ser útil al cambiar al escritorio\n\n<color=yellow>{2}</color> - el juego se ejecuta en una ventana normal. El tamaño de la ventana depende de la resolución</color>",
+                    "dithering": "Activá esto solo para reducir las \"bandas de color\"",
+                    "dynamicwater": "Determina si el agua debe ser dinámica (en movimiento). Si está desactivado, el agua siempre será estática",
+                    "filmgrain": "Si está activado, un sutil efecto de grano de película será visible",
                     "framelimiter": "Limita los FPS máximos",
-                    "gpuresidentdrawer": "Activa/desactiva GPU Resident Drawer de Unity. Habilitarlo mejora rendimiento, pero si da problemas podés desactivarlo",
-                    "grassocclusion": "Evita que el pasto sea visible a través de objetos",
-                    "infiniteocean": "Cuando está habilitado, un océano infinito (falso) siempre es visible en el horizonte. No es exacto, pero generalmente ofrece una vista más agradable",
-                    "keepdistantbuildingsvisible": "Los edificios permanecerán visibles aun más allá de la distancia de renderizado",
-                    "lodbias": "Determina cuánto tiempo los modelos de alta calidad permanecen visibles según la distancia.\nValores bajos muestran modelos LOD más pronto",
-                    "lodfade": "Si está activado, el cambio entre niveles LOD será suave",
-                    "maxdebris": "Determina la cantidad total de escombros en el mundo\n(No se refiere a cada parte, sino por objeto)",
-                    "maxlights": "Máxima cantidad de luces renderizadas simultáneamente",
-                    "monitor": "Selecciona qué monitor usar",
-                    "motionblur": "Si no te gusta el Motion Blur, podés desactivar solo \"Movimiento de cámara\"",
-                    "motionblurcamera": "Si está activado, el desenfoque afecta al movimiento de cámara además de objetos",
-                    "npcfur": "Determina si los animales deben tener pelaje (es decir, “esponjosos”). Esto se nota más cuando estás cerca de un animal, pero tiene un costo de rendimiento",
-                    "npcfurhelp": "Nota: Es recomendable utilizar esta opción sólo con DLSS o FSR",
+                    "gpuresidentdrawer": "Activa o desactiva el GPU Resident Drawer de Unity. Activarlo mejora el rendimiento, pero si experimentás algún problema, podés probar desactivarlo",
+                    "grassocclusion": "La oclusión de césped evita que el césped sea visible a través de objetos como muebles o elementos de construcción",
+                    "infiniteocean": "Cuando está activado, un océano infinito (falso) siempre es visible en el horizonte. No es preciso, pero generalmente hace que la vista sea más agradable",
+                    "keepdistantbuildingsvisible": "Si está activado, los edificios permanecerán visibles (una vez que hayan sido generados) más allá de la distancia máxima de visión, independientemente de la configuración de distancia de visión de edificios",
+                    "lodbias": "Determina cuánto tiempo la versión de alto detalle de ciertos objetos (como plantas) debe permanecer visible (dependiendo de qué tan lejos estén).\nValores más bajos hacen que las versiones de bajo detalle (LOD) se vuelvan visibles mucho antes",
+                    "lodfade": "Determina cómo se mezclan los cambios de nivel LOD:\nDesactivado = cambio instantáneo, Dithered = cross-fade basado en distancia (mejor rendimiento), Animado = cross-fade suave a lo largo del tiempo",
+                    "maxdebris": "Determina la cantidad total de escombros en el mundo. Tené en cuenta que esto no se refiere a partes individuales de escombros, sino que cuenta por objeto.\nMás precisamente, esto determina cuántos objetos pueden generar escombros en el mundo al mismo tiempo",
+                    "maxlights": "Determina el número máximo de luces que el juego renderiza simultáneamente",
+                    "mipmapstreaming": "Si está activado, las texturas de objetos, ítems, plantas y PNJ solo se cargan en la resolución que necesitan actualmente. Esto reduce el uso de VRAM.\n\n<color=orange>Requiere reiniciar el juego</color>",
+                    "monitor": "Determina qué monitor (si hay más de uno conectado) debe usarse",
+                    "motionblur": "Si no te gusta el desenfoque de movimiento, considerá desactivar solo \"Movimiento de cámara\" - esto desactiva el desenfoque de movimiento para el movimiento de cámara,\npero los objetos en movimiento rápido aún tendrán un desenfoque de buen aspecto",
+                    "motionblurcamera": "Si está activado, el desenfoque de movimiento también se aplicará al movimiento de la cámara - de lo contrario, solo se aplica a objetos en movimiento rápido.\nSi no te gusta el desenfoque de movimiento, considerá mantenerlo activo pero solo desactivando \"Movimiento de cámara\"",
+                    "npcfur": "Determina si los animales deben renderizarse con pelaje (es decir, \"esponjosos\"). Esto es más notable cuando estás cerca de un animal, pero tiene un costo de rendimiento",
+                    "npcfurhelp": "Nota: Es recomendable usar esta opción solo con DLSS o FSR",
                     "performance": {
-                        "big": "Alto",
-                        "huge": "Muy alto",
+                        "big": "Grande",
+                        "huge": "Enorme",
                         "impact": "Impacto en rendimiento: {0}",
                         "medium": "Medio",
-                        "minor": "Mínimo",
+                        "minor": "Inapreciable",
                         "none": "Ninguno",
-                        "small": "Bajo"
+                        "small": "Pequeño"
                     },
-                    "resolution": "Resolución de la ventana del juego. Para mejores resultados, establecé la resolución igual a la de tu escritorio",
+                    "refractions": "Determina si se aplica refracción/distorsión al vidrio o al agua",
+                    "resolution": "Resolución de la ventana del juego. Para mejores resultados, establecé la resolución a la resolución de tu escritorio",
                     "resolutionlabel": "Resolución del escritorio: {0}x{1}",
-                    "resolutionscale": "Bajar este valor permite renderizar el juego a una resolución menor sin cambiar la resolución real.\n\n<color=yellow>¡Solo deberías bajar el valor si tenés problemas de rendimiento!</color>",
-                    "roughrefractions": "Determina si se habilita la refracción borrosa / rugosa (p. ej. en vidrio lechoso)",
-                    "screenspacereflections": "Reflejos básicos. Solo pueden reflejar objetos que actualmente se ven en pantalla. Es especialmente útil para reflejos pequeños, como charcos de agua",
+                    "resolutionscale": "Reducir este valor te permite renderizar el juego en una resolución más baja sin cambiar la resolución real.\n\n<color=yellow>¡Solo debés reducir el valor si experimentás problemas de rendimiento!</color>",
+                    "roughrefractions": "Determina si la refracción difusa/debe estar activada (ej. en vidrio lechoso)",
+                    "screenspacereflections": "Reflejos básicos. Esto solo puede reflejar objetos que están actualmente visibles en pantalla. Esto es especialmente útil para reflejos más pequeños, como charcos de agua",
                     "shadowquality": "Determina la calidad general de las sombras, es decir, la resolución de los mapas de sombras",
-                    "shadows": "Determina si las luces proyectan sombras",
-                    "shadowsgrass": "Determina si el pasto proyecta sombras",
-                    "shadowsterrain": "Determina si el terreno proyecta sombras. Se recomienda mantener esta opción activa",
-                    "softparticles": "Si está activado, las partículas tienen bordes suaves al intersectarse con objetos",
-                    "supersampling": "Establece un filtro de supermuestreo / escalado. Esto puede mejorar mucho el rendimiento",
+                    "shadows": "Determina si las luces deben proyectar sombras",
+                    "shadowsgrass": "Determina si el césped debe proyectar sombras",
+                    "shadowsterrain": "Determina si el terreno debe proyectar sombras. Se recomienda mantener esta configuración activa",
+                    "softparticles": "Si está activado, las partículas tienen bordes suaves al intersectar con objetos",
+                    "supersampling": "Establece un filtro de supermuestreo/mejora de resolución. Esto puede mejorar enormemente el rendimiento",
                     "terraindistanceblend": "Si está activado, las texturas del terreno se verán mucho mejor a distancia",
-                    "terrainheightblend": "Si está activado, diferentes texturas en el terreno se mezclarán teniendo en cuenta su altura.\nSi está desactivado, habrá solo una interpolación lineal básica entre texturas",
-                    "tessellation": "Agrega profundidad física y relieve al terreno. Requiere una tarjeta gráfica potente",
-                    "texturequality": "Determina la calidad global de las texturas. Solo reducí este valor si no tenés suficiente VRAM",
-                    "texturequalityconstructions": "Determina la calidad de textura de edificios y elementos de construcción. ¡Advertencia: valores altos aumentan significativamente el uso de VRAM!",
-                    "texturequalityterrain": "Determina la calidad de textura del terreno. Advertencia: valores altos aumentan el uso de VRAM",
-                    "underwatergodrays": "Muestra haces de luz solar animados al bucear cerca de la superficie del agua. Se desvanecen con la profundidad",
-                    "viewdistance": "Determina la distancia de vista detallada para el pasto y los sectores detallados",
-                    "viewdistancebuildings": "Determina la distancia de vista para edificios y construcciones",
-                    "viewdistancelod": "Determina la distancia de vista total",
-                    "volumetricclouds": "Si está activado, el juego renderizará nubes 3D volumétricas en el mundo",
-                    "volumetriccloudsquality": "Determina la calidad de renderizado de las nubes volumétricas. Se nota más si estás a la altura de las nubes o por encima de ellas; de lo contrario, un ajuste medio suele ser suficiente.\n\nTené en cuenta que los ajustes de alta calidad tienen un impacto considerable en el rendimiento",
+                    "terrainheightblend": "Si está activado, diferentes texturas en el terreno se mezclarán teniendo en cuenta su altura.\nSi está desactivado, solo habrá una interpolación lineal básica entre texturas",
+                    "tessellation": "Agrega profundidad física y rugosidad al terreno. Requiere una tarjeta gráfica potente",
+                    "texturememory": "Aprox. {0} MB VRAM",
+                    "texturememoryautooff": "Aprox. {0} MB VRAM (Auto: no se necesita streaming, la calidad no excede la resolución base)",
+                    "texturememorystreaming": "Aprox. {0} MB VRAM (base {1} MB + caché {2} MB)",
+                    "texturequality": "Determina la calidad global de texturas. Esto afecta objetos, ítems, plantas y PNJ.\nSolo reducí este valor si no tenés suficiente VRAM",
+                    "texturequalityconstructions": "Determina la calidad de texturas de edificios y elementos de construcción",
+                    "texturequalityterrain": "Determina la calidad de texturas del terreno",
+                    "underwatergodrays": "Muestra rayos de luz solar animados al bucear cerca de la superficie del agua. Se desvanecen con la profundidad de buceo",
+                    "viewdistance": "Determina la distancia de visión detallada para césped y chunks detallados",
+                    "viewdistancebuildings": "Determina la distancia de visión para edificios y construcciones",
+                    "viewdistancelod": "Determina la distancia de visión total",
+                    "volumetricclouds": "Si está activado, el juego renderizará nubes 3D volumétricas en el mundo del juego",
+                    "volumetriccloudsquality": "Determina la calidad de renderizado de nubes volumétricas. Esto se nota principalmente si estás a la altura de las nubes o por encima de ellas - de lo contrario, una configuración media generalmente es suficiente.\n\nTené en cuenta que las configuraciones de alta calidad tienen un impacto considerable en el rendimiento",
                     "volumetriclightfilter": "Si está activado, se aplicará un filtro de suavizado a las luces volumétricas",
-                    "volumetriclights": "Determina si las luces volumétricas (como los rayos de sol) deben ser visibles",
-                    "vsync": "Limita los fotogramas a la tasa de refresco de tu monitor para prevenir el \"tearing\".\nEsto puede tener un impacto en el rendimiento",
-                    "waterlinequality": "Determina qué tan precisamente el juego debe calcular la línea de agua al estar sumergido",
-                    "waterupdateinterval": "Determina con qué frecuencia el juego debe recalcular el flujo de agua por <b>segundo</b>. <u>Valores más altos tienen mayor impacto en el rendimiento</u>",
-                    "waterwakeeffect": "Determina si los botes y otros elementos en movimiento deben dejar una estela en el agua.\n\nPuede causar problemas de rendimiento en tarjetas gráficas antiguas.",
-                    "waterwaves": "Determina si el juego debe calcular olas 3D reales en el agua",
-                    "weatherparticles": "Determina la cantidad de partículas de lluvia y nieve. Reduce este valor si el juego sufre tirones o se bloquea durante lluvias o nevadas intensas (por ejemplo, en portátiles o tarjetas gráficas antiguas)",
+                    "volumetriclights": "Determina si las luces volumétricas (como rayos de luz) deben ser visibles",
+                    "vsync": "Limita la tasa de cuadros a la frecuencia de actualización de tu monitor para evitar el \"tearing\".\nEsto puede tener un impacto en el rendimiento",
+                    "waterlinequality": "Determina con qué precisión el juego debe calcular la línea de agua cuando estás sumergido",
+                    "waterupdateinterval": "Determina con qué frecuencia el juego debe recalcular el flujo de agua por <b>segundo</b>. <u>Valores más altos tienen un mayor impacto en el rendimiento</u>",
+                    "waterwakeeffect": "Determina si los botes y otros elementos en movimiento deben dejar un rastro de estela en el agua.\n\nPuede causar problemas de rendimiento en tarjetas gráficas más antiguas.",
+                    "waterwaves": "Determina si el juego debe calcular ondas 3D reales en el agua",
+                    "weatherparticles": "Determina la cantidad de partículas de lluvia y nieve. Reducí esto si el juego se traba o se bloquea durante lluvia o nevadas intensas (ej. en laptops o tarjetas gráficas más antiguas)",
                     "wind": "Determina el modo de viento"
                 },
                 "underwatergodrays": "Rayos solares submarinos",
@@ -8071,17 +8579,17 @@
                     "fsr1": "AMD FSR 1.0 (Legacy)",
                     "fsr2": "AMD FSR 2.0",
                     "modes": {
-                        "balanced": "Balanceado",
+                        "balanced": "Equilibrado",
                         "custom": "Personalizado",
-                        "highquality": "Alta Calidad",
+                        "highquality": "Alta calidad",
                         "performance": "Rendimiento",
                         "quality": "Calidad",
-                        "ultraperformance": "Ultra Rendimiento",
-                        "ultraquality": "Ultra Calidad"
+                        "ultraperformance": "Ultra rendimiento",
+                        "ultraquality": "Ultra calidad"
                     },
                     "name": "Escalador",
                     "none": "Ninguno",
-                    "quality": "Calidad",
+                    "quality": "Calidad del escalador",
                     "recommended": "Recomendado: {0}",
                     "simple": "Escalador básico"
                 },
@@ -8090,27 +8598,27 @@
                     "button": "Ajuste de vista",
                     "cinematicbars": "Barras negras cinematográficas",
                     "contrast": "Contraste",
-                    "crosshair": "Mira",
-                    "crosshaircolor": "Color de la mira",
-                    "crosshairsize": "Tamaño de la mira",
+                    "crosshair": "Punto de mira",
+                    "crosshaircolor": "Color del punto de mira",
+                    "crosshairsize": "Tamaño del punto de mira",
                     "fov": "Campo de visión (FOV)",
                     "gamma": "Gamma",
                     "header": "Ajuste de vista",
-                    "hue": "Tono",
+                    "hue": "Matiz",
                     "panini": "Proyección Panini",
                     "saturation": "Saturación",
-                    "tooltip": "Abre un menú para ajustar FOV, brillo, contraste, etc.",
+                    "tooltip": "Abre un menú para ajustar configuraciones como campo de visión (FOV), brillo, contraste, etc.",
                     "tooltips": {
-                        "cinematicbars": "Ajusta el tamaño de las barras negras opcionales",
-                        "crosshair": "Define la mira predeterminada",
-                        "fov": "Cambia el campo de visión. <color=yellow>Valor por defecto: 75</color>",
-                        "panini": "Útil con FOV grande o pantallas ultraanchas. Reduce distorsión.\n<color=yellow>Valor por defecto: 0</color>"
+                        "cinematicbars": "Establece el tamaño de las barras negras cinematográficas opcionales (en la parte superior e inferior de la pantalla)",
+                        "crosshair": "Establece el punto de mira predeterminado para el juego",
+                        "fov": "Cambia el campo de visión (FOV). <color=yellow>El valor predeterminado es 75</color>",
+                        "panini": "Usá esto solo si estás usando configuraciones de campo de visión grandes o jugás en una pantalla ultra ancha. Esto reduce el estiramiento. <color=yellow>El valor predeterminado es 0</color>"
                     }
                 },
-                "viewdistance": "Detalles de distancia de vista",
-                "viewdistancebuildings": "Distancia de vista (edificios)",
-                "viewdistanceitems": "Ver elementos de distancia",
-                "viewdistancelod": "Distancia total de vista",
+                "viewdistance": "Detalles de distancia de visión",
+                "viewdistancebuildings": "Distancia de visión de edificios",
+                "viewdistanceitems": "Distancia de visión de ítems",
+                "viewdistancelod": "Distancia de visión total",
                 "volumetricclouds": "Nubes volumétricas",
                 "volumetriccloudsquality": "Calidad de nubes volumétricas",
                 "volumetriclightquality": "Calidad de luces volumétricas",
@@ -8131,12 +8639,12 @@
                     "100": "100x",
                     "05": "0.5x"
                 },
-                "waterheader": "Agua (experimental)",
+                "waterheader": "Agua",
                 "waterlinequality": "Calidad de línea de agua (buceo)",
-                "waterupdateinterval": "Intervalo de actualización del agua",
-                "waterwakeeffect": "Efecto de estela en el agua",
-                "waterwaves": "Olas en el agua",
-                "weatherparticles": "Partículas meteorológicas",
+                "waterupdateinterval": "Intervalo de actualización de agua",
+                "waterwakeeffect": "Efecto de estela de agua",
+                "waterwaves": "Olas de agua",
+                "weatherparticles": "Partículas climáticas",
                 "wind": "Calidad del viento",
                 "windowed": "Ventana"
             },
@@ -8235,6 +8743,7 @@
                 "hudquickslotcolor": "HUD: Color de accesos rápidos",
                 "hudquickslotopacity": "HUD: Opacidad de accesos rápidos",
                 "hudquickslotsize": "HUD: Tamaño de accesos rápidos",
+                "hudshowcompass": "HUD: Mostrar barra de orientación",
                 "hudshowquickslotsduration": "HUD: Duración visible de accesos rápidos",
                 "hudshowselecteditem": "HUD: Mostrar ítem seleccionado",
                 "hungerthirst": "Hambre / Sed (solo supervivencia)",
@@ -8260,6 +8769,7 @@
                 "outline": "Mostrar esquema del elemento",
                 "pauseinmenu": "Pausar juego en menú",
                 "peacefulmode": "Modo pacífico",
+                "pianosheetpauseonwrongkey": "Piano: Pausa en notas incorrectas",
                 "pickupoutline": "Resaltar elementos (esquema)",
                 "plantgrowthduration": "Duración del crecimiento de plantas",
                 "playergroupmarkeropacity": "Opacidad de marcadores de grupo",
@@ -8278,6 +8788,7 @@
                 "showbuildinginformation": "Mostrar información de construcción",
                 "showbuildingmarker": "Mostrar marcador",
                 "showbuildingpivots": "Mostrar pivotes",
+                "showchatduration": "Duración de la visibilidad del chat",
                 "showchatonmessage": "Mostrar chat al recibir mensaje",
                 "showfps": "Mostrar FPS",
                 "shownametags": "Mostrar nombres",
@@ -8300,12 +8811,22 @@
                 "steamshowfriendlist": "Mostrar lista de amigos",
                 "temperature": "Temperatura (solo supervivencia)",
                 "temperatureunit": "Escala de temperatura",
+                "thirdpersoncameraside": "Tercera persona: posición de la cámara",
+                "thirdpersoncamerasides": {
+                    "center": "Centrada",
+                    "left": "Izquierda",
+                    "right": "Derecha"
+                },
                 "timeduration": "Duración del día del juego",
                 "timedurations": {
                     "1h": "1 hora",
                     "1h30m": "1 hora 30 minutos",
                     "2h": "2 horas",
+                    "3h": "3 horas",
                     "4h": "4 horas",
+                    "5h": "5 horas",
+					"6h": "6 horas",
+					"9h": "9 horas",
                     "10m": "10 minutos",
                     "12h": "12 horas",
                     "20m": "20 minutos",
@@ -8349,6 +8870,7 @@
                     "gravityplants": "Si está activado, las plantas flotantes se rompen si no tienen contacto con el suelo",
                     "healthregeneration": "Determina si la salud debería regenerarse automáticamente (si el jugador no tiene hambre ni sed)",
                     "hudquickslotopacity": "Determina cuán transparentes u opacos deben ser los accesos rápidos de la barra rápida",
+                    "hudshowcompass": "Determina si se debe mostrar una barra de brújula en la parte superior del HUD mientras haya una brújula en una ranura de equipo",
                     "hudshowselecteditem": "Determina si el objeto equipado actualmente debe ser visible en la esquina superior derecha del HUD",
                     "hungerthirst": "Determina si el hambre y la sed deben estar activados en modo supervivencia",
                     "hungerthirstduration": "Factor de duración hasta que el jugador tenga hambre/sed.\n\nEl valor predeterminado es 100%. Valores más bajos hacen que el jugador tenga hambre/sed más a menudo",
@@ -8370,6 +8892,7 @@
                     "outline": "Si está habilitado, los elementos activos y los elementos sobre los que se pase el cursor mostrarán un pequeño contorno, lo que los hará más visibles",
                     "pauseinmenu": "Si está activado, el juego se pausa cuando el menú está abierto (solo un jugador)",
                     "peacefulmode": "Si está activado, los enemigos ya no te atacan (a menos que los ataques primero)",
+                    "pianosheetpauseonwrongkey": "Determina si la partitura del piano espera a que suene la nota correcta después de una nota incorrecta. Si está desactivada, las notas incorrectas se marcan en rojo brevemente y la partitura continúa",
                     "pickupoutline": "Cuando esta opción está habilitada, aparece un contorno alrededor de los objetos y las plantas coleccionables al mirarlos (para resaltarlos)",
                     "plantgrowthduration": "Determina el factor de duración del crecimiento de las plantas.\nValor predeterminado 100%. 50% reduce a la mitad el tiempo, 200% lo duplica",
                     "playergroupmarkeropacity": "Determina la opacidad de los marcadores de grupo de jugadores (visibles si invitas a otro jugador a tu grupo)",
@@ -8385,6 +8908,7 @@
                     "showbuildinggrid": "Determina si la cuadrícula debe ser visible mientras se construye (solo si la cuadrícula está activada)",
                     "showbuildinggridonselector": "Determina si la cuadrícula también debe ser visible en el elemento de vista previa",
                     "showbuildinginformation": "Si está activado, se mostrará información del modo de construcción (cuadrícula, rotación, etc.) en la parte izquierda de la pantalla mientras se construye",
+                    "showchatduration": "Determina cuánto tiempo debe permanecer visible el chat cuando aparece",
                     "showchatonmessage": "Desactivá esto si no querés que el chat aparezca cuando llega un nuevo mensaje",
                     "showfps": "Si está activado, los FPS actuales se mostrarán en la esquina inferior derecha del HUD",
                     "shownametags": "Si está activado, las etiquetas de nombre de otros jugadores serán visibles en multijugador (dependiendo de la configuración del servidor)",
@@ -8402,6 +8926,7 @@
                     "steamshowfriendlist": "Si está activado, la lista de amigos de Steam aparecerá en el menú principal",
                     "temperature": "Si está activado, la temperatura ambiental afecta al jugador (en modo supervivencia)",
                     "temperatureunit": "Escala de temperatura",
+                    "thirdpersoncameraside": "Determina si la cámara se coloca detrás del hombro izquierdo o derecho en la vista en tercera persona, o si se centra por encima de la cabeza",
                     "timeduration": "Determina cuánto dura un día completo dentro del juego (día+noche). Predeterminado: 1 hora",
                     "undosteps": "Determina cuántas acciones podés deshacer",
                     "usecustomgridsizes": "Activa esta opción si querés definir tus propios tamaños de cuadrícula",
@@ -8421,6 +8946,7 @@
                 }                
             },
             "preset": {
+                "auto": "Auto",
                 "custom": "Personalizado",
                 "default": "Predeterminado",
                 "high": "Alto",
@@ -8541,12 +9067,82 @@
                 "version": "Versión: {0}"
             }
         },
+        "technicalobject": {
+            "active": "Activo",
+            "areadepth": "Profundidad del área",
+            "areaheight": "Altura del área",
+            "areawidth": "Ancho del área",
+            "boxheight": "Altura de la caja",
+            "boxmargin": "Margen de la caja",
+            "collision": "Colisión",
+            "collisionmode": "Modo",
+            "collisions": {
+                "box": "Caja",
+                "none": "Ninguno",
+                "plane": "Suelo"
+            },
+            "color": "Color",
+            "copy": "Copiar valores",
+            "groups": {
+                "appearance": "Apariencia",
+                "area": "Área de aparición",
+                "collision": "Colisión",
+                "emission": "Emisión",
+                "movement": "Movimiento",
+                "orientation": "Orientación"
+            },
+            "growth": "Crecimiento",
+            "heading": "Rotación",
+            "lifetimemax": "Duración máx.",
+            "lifetimemin": "Duración mín.",
+            "paste": "Pegar valores (mismo tipo de objeto, se mantiene la orientación)",
+            "radius": "Radio",
+            "randomness": "Aleatoriedad",
+            "shape": "Forma",
+            "shapes": {
+                "box": "Caja",
+                "cone": "Cono",
+                "hemisphere": "Hemisferio",
+                "sphere": "Esfera"
+            },
+            "size": "Tamaño",
+            "spawnrate": "Tasa de aparición",
+            "speed": "Velocidad",
+            "spread": "Dispersión",
+            "tilt": "Inclinación",
+            "tooltips": {
+                "areadepth": "Área de aparición a lo largo del eje z local (metros)",
+                "areaheight": "Área de aparición a lo largo del eje y local (metros)",
+                "areawidth": "Área de aparición a lo largo del eje x local (metros)",
+                "boxheight": "Altura de la caja de colisión debajo del punto de aparición (metros)",
+                "boxmargin": "Distancia de las paredes de la caja desde el área de aparición (metros), ej. tan grande como la distancia de dispersión",
+                "collision": "Las partículas colisionan con terreno, construcciones y objetos (consume rendimiento)",
+                "collisionmode": "Ninguno: las gotas caen durante toda su duración. Suelo: las gotas se detienen en la primera superficie debajo del punto de aparición (máx. 10 m). Caja: las gotas permanecen dentro de una caja debajo del punto de aparición",
+                "dropsize": "Tamaño de las gotas (1 = tamaño predeterminado)",
+                "growth": "Tamaño final relativo al tamaño inicial",
+                "heading": "Rotación alrededor del eje vertical (grados)",
+                "lifetime": "Duración de una partícula (segundos)",
+                "radius": "Radio del área de aparición (metros)",
+                "randomness": "Desviación lateral aleatoria de las partículas",
+                "shape": "Forma del área de aparición",
+                "size": "Tamaño inicial de una partícula (metros)",
+                "spawnrate": "Partículas por segundo",
+                "speed": "Velocidad de ascenso (m/s)",
+                "spread": "Ángulo de dispersión en grados (solo cono y caja)",
+                "tilt": "Inclinación de la dirección de emisión (grados, 0 = dirección predeterminada, 180 = invertida)",
+                "turbulence": "Remolino aleatorio de las partículas",
+                "wind": "Influencia del viento del juego"
+            },
+            "turbulence": "Turbulencia",
+            "wind": "Viento"
+        },
         "tooltips":{
             "color": {
                 "clear": "Borrar color",
                 "custom": "Color personalizado"
             },
             "crafting": {
+                "addfavorite": "Agregar a Favoritos",
                 "alreadyininventory": "Objetos ya en el inventario",
                 "category": "<color=#0185BC>Categoría: {0}  ({1})</color>",
                 "colorpicker": "Haz clic para cambiar el color predeterminado\n\n<color=yellow>Clic derecho para restaurar el color</color>",
@@ -8555,22 +9151,26 @@
                 "recipemissingrequirements": "Intenta fabricar primero:",
                 "recipeunavailableonthisworld": "Este objeto no puede fabricarse en este mundo",
                 "recipeunknownrequirement": "Aún desconocido",
+                "removefavorite": "Quitar de favoritos",
                 "totalcount": "Cantidad total de objetos que obtendrás"
             },
             "filebrowser": {
-                "addfavorite": "Agregar a Favoritos",
-                "back": "Volver",
-                "bottom": "Ir al final",
+                "addfavorite": "Agregar a favoritos",
+                "back": "Regresar",
+                "bottom": "Desplazarse hasta el final",
                 "desktop": "Escritorio",
-                "favorites": "Mostrar Favoritos",
+                "editpath": "Editar ruta",
+				"favorites": "Mostrar favoritos",
+                "forward": "Avanzar",
                 "hidehiddenfiles": "Ocultar archivos ocultos",
                 "home": "Inicio",
                 "pictures": "Imágenes",
                 "refresh": "Actualizar",
-                "removefavorite": "Eliminar de Favoritos",
+				"removefavorite": "Quitar de favoritos",
                 "root": "Equipo",
                 "showhiddenfiles": "Mostrar archivos ocultos",
                 "top": "Ir al inicio",
+                "up": "Carpeta principal",
                 "user": "Carpeta de usuario"
             },
             "general": {
@@ -8633,7 +9233,15 @@
                 "strength": "Fuerza: {0}",
                 "weapons": {
                     "damage": "Daño: {0}",
-                    "dps": "DPS: {0}"
+                    "dps": "DPS: {0}",
+                    "knockdown": "Probabilidad de derribo: {0}",
+                    "knockdownlevels": {
+						"high": "Alto",
+						"low": "Bajo",
+						"moderate": "Moderado",
+						"veryhigh": "Muy Alto",
+						"verylow": "Muy Bajo"
+					}
                 }
             },
             "map": {
