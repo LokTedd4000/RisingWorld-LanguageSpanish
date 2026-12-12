@@ -1,9 +1,9 @@
 # Rising World – Español (es-ES)  
-![Game Version](https://img.shields.io/badge/game%20version-0.9.3%20Animal%20Feeding%20and%20Taming,%20better%20caves%20and%20much%20more!-blue)
+![Game Version](https://img.shields.io/badge/game%20version-0.9.4%20Third%20Person%20View,%20Smarter%20NPCs,%20Sharks%20&%20Dolphins%20and%20more!-blue)
 ![Language](https://img.shields.io/badge/language-Espa%C3%B1ol-red)
 
 ¡Hola!  
-Este repositorio **ya trae todo listo** para jugar **Rising World** en **español de España (es-ES)** hasta la actualización **0.9.3: Animal Feeding and Taming, better caves and much more!**.
+Este repositorio **ya trae todo listo** para jugar **Rising World** en **español de España (es-ES)** hasta la actualización **0.9.4: Third Person View, Smarter NPCs, Sharks & Dolphins and more!**.
 
 > ¿Es tu primera vez? 😏  
 > ¡Es súper fácil! Solo descomprimís y pegás en la carpeta del juego.
