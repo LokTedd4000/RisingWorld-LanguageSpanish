@@ -77,13 +77,14 @@
         },
         "id": "ID: {0}",
         "ore": {
-            "aluminium": "Mena de aluminio",
+            "aluminium": "Mineral de aluminio",
             "coal": "Carbón",
-            "iron": "Mena de hierro",
-            "mithril": "Mena de mitril",
-            "sulfur": "Mena de azufre",
-            "tungsten": "Mena de tungsteno",
-            "unknown": "Mena desconocida"
+            "gold": "Mineral de oro",
+            "iron": "Mineral de hierro",
+            "mithril": "Mineral de mitril",
+            "sulfur": "Mineral de azufre",
+            "tungsten": "Mineral de tungsteno",
+            "unknown": "Mineral desconocida"
         },
         "terrain": {
             "category": {
@@ -1186,6 +1187,7 @@
             "fun": "Diversión y juegos",
             "furnaces": "Hornos de fundición",
             "general": "General",
+            "gliders": "Planeadores",
             "headgear": "Sombreros",
             "ladders": "Escaleras",
             "lights": "Iluminación",
@@ -1211,6 +1213,7 @@
             "shoes": "Zapatos",
             "shootingtargets": "Blancos de tiro",
             "signs": "Carteles",
+            "sleds": "Trineos",
             "snacks": "Bocadillos",
             "specialoutfits": "Ropajes especiales",
             "statues": "Estatuas",
@@ -2594,6 +2597,10 @@
         "snow": {
             "name": "Nieve"
         },
+        "snowball": {
+			"desc": "Se puede lanzar a otros jugadores o animales sin causar daño",
+			"name": "Bola de nieve"
+		},
         "soccerball": {
             "desc": "Usado para jugar al fútbol",
             "name": "Pelota de fútbol"
@@ -2841,6 +2848,10 @@
         "unicornhide": {
             "name": "Piel de unicornio"
         },
+        "vehicleitem": {
+			"desc": "Representa un vehículo que se puede colocar",
+			"name": "Vehículo"
+		},
         "volcanicrock": {
             "name": "Roca volcánica"
         },
@@ -3771,6 +3782,7 @@
             "cannotaddimage": "No se pudo adjuntar la imagen",
             "cannotdeconstruct": "No podés desarmar este vehículo",
             "cannotdowhilepassengers": "No podés hacer eso mientras todavía hay pasajeros",
+            "cannotpickup": "No puedes recoger este vehículo",
             "changegear": "Para acelerar, usá {0} y {1} para cambiar de marcha",
             "exit": "Presioná ESC para salir",
             "findvehiclenotfound": "No se encontró ningún vehículo",
@@ -3779,10 +3791,17 @@
             "missingcomponents": "A este vehículo todavía le faltan {0} componentes",
             "nofreeseat": "No se encontró ningún asiento libre",
             "otherstagerequired": "Este kit solo puede ensamblarse en: <color=yellow>{0}</color>",
+            "packingup": "Cargando el vehículo...",
+            "packupnotnow": "Aterriza y detente para cargar el vehículo",
+            "placingcompletevehicle": "Colocando el vehículo...",
             "placingvehicle": "Colocando componente del vehículo...",
             "pushingwhilepassengers": "Es difícil empujar el bote mientras aún tiene pasajeros",
             "pushingwhilestandingonit": "Es difícil empujar el bote mientras estás encima de él",
+            "quickdeploying": "Configurando el vehículo...",
+            "quickdeploynoground": "Necesitas un suelo firme bajo tus pies para configurar el vehículo",
+            "quickdeploynotnow": "No puedes configurar el vehículo en este momento",
             "seatoccupied": "Este asiento está ocupado",
+            "storagenotempty": "El compartimento de carga del vehículo debe estar vacío",
             "vehicleassemblyrequired": "Solo podés ensamblar este kit en un vehículo existente"
         },
         "voipdisabled": "El chat de voz está deshabilitado",
@@ -3866,6 +3885,10 @@
             "celsius": "Celsius (°C)",
             "fahrenheit": "Fahrenheit (°F)"
         },
+        "unitsystem": {
+			"imperial": "Imperial (mph, ft)",
+			"metric": "Métrico (km/h, m)"
+		},
         "world": {
             "caves": {
                 "disabled": "Sin cuevas",
@@ -5164,6 +5187,8 @@
             "editownobjects": "Determina si el jugador puede editar sus propios objetos (como muebles)",
             "editownvegetations": "Determina si el jugador puede editar sus propias plantas o árboles",
             "editvegetations": "Determina si el jugador puede editar plantas o árboles",
+            "paintownvegetations": "Determina si el jugador puede pintar sus propias plantas o árboles",
+            "paintvegetations": "Determina si el jugador puede pintar plantas o árboles",
             "placeconstructions": "Determina si el jugador puede colocar elementos de construcción",
             "placeobjects": "Determina si el jugador puede colocar objetos (como muebles)",
             "placeobjectsexception": "Si \"placeobjects\" no está permitido, aquí se pueden especificar excepciones (objetos que el jugador aún puede colocar)",
@@ -5486,6 +5511,10 @@
         "edit": {
             "color": "Cambiar color",
             "continuous": "Edición continua",
+            "filter": "Filtro",
+            "filteractive": "Criterios activos: {0}",
+            "filtermatches": "{0} / {1} elementos",
+            "filternone": "Sin filtro",
             "repeat": "Repetir última acción",
             "resize": "Escalar",
             "rotate": "Rotar",
@@ -5493,6 +5522,7 @@
             "texture": "Cambiar textura",
             "tooltips": {
                 "color": "Cambia el color de pintura del elemento",
+                "filter": "Limita qué elementos de construcción de la zona se ven afectados por todas las acciones de edición (textura, color, forma, rotación, cambio de tamaño, repetición). En el caso de elementos individuales, se aplica a las ediciones repetidas.",
                 "repeat": "Ejecuta la última acción realizada en este elemento",
                 "resize": "Cambia el tamaño del elemento",
                 "rotate": "Rota el elemento",
@@ -5653,8 +5683,7 @@
                 "disarm": "Desarmar",
                 "set": "Colocar",
                 "trigger": "Activar disparador"
-            },
-            "trashcan": "Abrir cofre"
+            }
         },
         "plants": {
             "currentdensity": "Densidad\n<#FFFF00>{0} %<#FFFFFF>",
@@ -5702,10 +5731,12 @@
             "deconstruct": "Desarmar (mantener)",
             "enter": "Entrar",
             "exit": "Salir",
+            "pickup": "Recoger (mantener)",
             "push": "Empujar",
             "rotate": "Rotar",
             "setimage": "Establecer imagen",
-            "setname": "Establecer nombre"
+            "setname": "Establecer nombre",
+            "setupright": "Colocar en posición vertical"
         }
     },
     "selector": {
@@ -5768,10 +5799,12 @@
             "constructionsplaced": "Elementos de construcción colocados",
             "deaths": "Muertes",
             "distancebyboat": "Distancia en bote",
+            "distancebyglider": "Distancia en planeador",
             "distancebymotorboat": "Distancia en lancha a motor",
             "distancebymount": "Distancia a caballo",
             "distancebyrowboat": "Distancia en bote a remo",
             "distancebysailboat": "Distancia en velero",
+            "distancebysled": "Distancia en trineo",
             "distancebyvehicle": "Distancia en vehículo",
             "distanceclimbed": "Distancia escalada",
             "distancefallen": "Distancia caída",
@@ -6033,7 +6066,8 @@
                         },
                         "craftobject": "FABRICAR OBJETO",
                         "selectshape": "SELECCIONAR FORMA",
-                        "selectvariant": "SELECCIONAR VARIANTE"
+                        "selectvariant": "SELECCIONAR VARIANTE",
+                        "targetquickslot": "→ Ranura {0}"
                     }
                 },
                 "leftabsolutecontainer": {
@@ -6256,6 +6290,54 @@
             "color": {
                 "header": "Cambiar color..."
             },
+            "filter": {
+                "affected": "Afectados: <b>{0}</b> de {1} elementos de construcción en el área",
+                "category": "Categoría",
+                "color": "Color",
+                "colormode": {
+                    "exact": "Exactamente este color",
+                    "unpainted": "Sin pintar"
+                },
+                "created": "Creado",
+                "creator": "Creador",
+                "creatorworld": "Generación del mundo",
+                "datemode": {
+                    "after": "después",
+                    "before": "antes",
+                    "on": "en"
+                },
+                "header": "Editar filtro",
+                "hint": "Se aplica a todas las ediciones en el área hasta que se restablezca. Todos los criterios activos deben coincidir.",
+                "hintsingle": "Se aplica a ediciones repetidas de elementos individuales hasta que se restablezca. Todos los criterios activos deben coincidir.",
+                "message": {
+                    "excluded": "Elemento excluido por el filtro ({0})",
+                    "invaliddate": "¡Fecha inválida! Ingresá una fecha como {0}",
+                    "nomatch": "Ningún elemento de construcción en el área coincide con el filtro ({0})",
+                    "reset": "Filtro restablecido"
+                },
+                "morecriteria": "+{0} criterios de filtro más",
+                "not": "no",
+                "prefix": "Filtro: {0}",
+                "prefixnot": "Filtro: no {0}",
+                "reset": "Restablecer",
+                "shape": "Forma",
+                "summary": {
+                    "date": "Creado {0} {1}",
+                    "is": "{0}: {1}",
+                    "isnot": "{0} no {1}"
+                },
+                "texture": "Textura",
+                "tooltips": {
+                    "active": "Activa este criterio",
+                    "addshape": "Agregar una forma",
+                    "addtexture": "Agregar una textura",
+                    "color": "Seleccionar el color",
+                    "date": "Fecha de creación, ej. {0}",
+                    "not": "Invierte este criterio, es decir, todos los elementos excepto los coincidentes son afectados",
+                    "reset": "Elimina todos los criterios inmediatamente (el filtro permanece restablecido incluso si cancelás después)",
+                    "value": "Clic para reemplazar, clic derecho para eliminar"
+                }
+            },
             "resize": {
                 "absolutescale": "Establecer tamaño absoluto",
                 "header": "Cambiar escala (absoluta)",
@@ -6284,6 +6366,7 @@
                 },
                 "tooltips": {
                     "lefttexture": "Seleccioná una textura filtro, es decir, solo los bloques con este material serán cambiados. Para cambiar todos los bloques seleccionados, no establezcas ninguna textura aquí.\n\n<color=orange>Para resetear el filtro, hacé clic derecho en la textura</color>",
+                    "lefttexturefilter": "Filtro de textura del área (parte del filtro de edición): solo se modifican los elementos con esta textura. Haz clic para seleccionar una textura; haz clic con el botón derecho para eliminar el filtro de textura. Hay más criterios disponibles en el menú radial en la sección \"Filtro\".\n\n<color=orange>El filtro se mantiene para futuras ediciones hasta que se restablezca</color>",
                     "lefttexturefixed": "Esta es la textura que será cambiada",
                     "righttexture": "Seleccioná la <u>nueva textura</u> aquí. Clic derecho para cambiar opciones adicionales"
                 }
@@ -6658,6 +6741,9 @@
                     "primary": "Suavizar piedra (bajar)",
                     "secondary": "Suavizar piedra (subir)"
                 },
+                "snowball": {
+					"throw": "Lanzar"
+				},
                 "terrain": {
                     "options": "Mostrar opciones",
                     "placemode": "Cambiar modo de colocación"
@@ -8929,11 +9015,13 @@
                     "thirdpersoncameraside": "Determina si la cámara se coloca detrás del hombro izquierdo o derecho en la vista en tercera persona, o si se centra por encima de la cabeza",
                     "timeduration": "Determina cuánto dura un día completo dentro del juego (día+noche). Predeterminado: 1 hora",
                     "undosteps": "Determina cuántas acciones podés deshacer",
+                    "unitsystem": "Unidades de medida para velocidades, alturas y distancias, por ejemplo, en la pantalla del planeador y en las estadísticas. La cinta métrica tiene su propia configuración",
                     "usecustomgridsizes": "Activa esta opción si querés definir tus propios tamaños de cuadrícula",
                     "weatherduration": "Determina cuánto dura el clima actual, es decir, cuánto tarda en cambiar.\nEl valor predeterminado es 100%. Establecer en 50% hará que haya el doble de cambios climáticos, 200% hará que haya la mitad",
                     "weatherpreset": "Establece un preset opcional para el clima.\n\n<b>Off:</b> Esto desactiva los cambios climáticos, es decir, el clima ya no cambia automáticamente.\n\n<b>Default:</b> Establece el preset de clima predeterminado.\n\n<b>Sunny:</b> Prefiere buen clima. Puede llover ocasionalmente, pero habrá mucha más luz solar.\n\n<b>Unsettled:</b> Prefiere mal clima, por lo que habrá más lluvia y tormentas."
                 },
                 "undosteps": "Pasos de deshacer",
+                "unitsystem": "Unidades de medida",
                 "usecustomgridsizes": "Usar cuadrícula personalizada",
                 "weatherduration": "Duración del clima",
                 "weatherpreset": "Preajuste de clima",
@@ -9022,6 +9110,13 @@
             }
         },
         "singleplayer": {
+            "lanhint": {
+                "dontshowagain": "No volver a mostrar esto",
+                "header": "Servidor LAN",
+				"message": "Un servidor LAN funciona de manera diferente a \"{0}\":\n\n• Tus amigos se unen usando tu dirección IP, no a través de la lista de amigos\n• Los jugadores que no estén en tu red doméstica solo pueden unirse si reenvías el puerto en tu enrutador\n\nSi solo quieres jugar con amigos, \"{0}\" es la opción más sencilla.",
+				"startlan": "Iniciar servidor LAN",
+                "useplaywithfriends": "Jugar con amigos en su lugar"
+            },
             "openforlan": "Abrir para LAN",
             "playlan": "Jugar vía LAN",
             "playsteamp2p": "Jugar vía Steam P2P",
@@ -9056,6 +9151,7 @@
                 "version": "Versión"
             },
             "tooltips": {
+                "hostoptions": "Más opciones (p. ej., LAN)",
                 "openforlan": "Inicia un servidor LAN. Los amigos pueden unirse mediante tu dirección IP",
                 "playwithfriends": "Inicia una sesión multijugador P2P. Los amigos pueden unirse mediante la lista de amigos"
             },
@@ -9332,6 +9428,10 @@
         }
     },
     "vehicle": {
+        "glider": {
+            "desc": "Un ala delta hecha de un armazón de madera y tela. Despega corriendo por una pendiente o desde un borde y planea por el aire. El viento que sopla contra la pendiente te eleva, pero aterriza suavemente",
+            "name": "Planeador"
+        },
         "rib": {
             "desc": "Un bote inflable con motor. Muy rápido y con controles directos. Tiene espacio para 4 pasajeros",
             "name": "Bote inflable (RIB)"
@@ -9343,6 +9443,10 @@
         "sailboat": {
             "desc": "Un pequeño velero. Utiliza la fuerza del viento para propulsarse, por lo que también depende de la dirección del viento y el control es indirecto —pero puede ser bastante rápido. Proporciona espacio para 3 personas.",
             "name": "Velero"
+        },
+        "woodensled": {
+            "desc": "Un trineo clásico de madera. Tiene capacidad para 2 pasajeros y se desliza mejor sobre la nieve y el hielo",
+            "name": "Trineo de madera"
         }
     }
 }
