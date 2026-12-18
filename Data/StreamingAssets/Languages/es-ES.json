@@ -6848,7 +6848,9 @@
                 "changesail": "Subir/bajar vela",
                 "changesailangle": "Cambiar ángulo de vela",
                 "changeseat": "Cambiar asiento",
-                "engine": "Motor"
+                "engine": "Motor",
+                "place": "Estacionar (Mantener)",
+				"placeandenter": "Estacionar y subir (Mantener)"
             }
         },
         "hud": {
